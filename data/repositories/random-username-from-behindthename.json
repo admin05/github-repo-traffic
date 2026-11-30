@@ -33,7 +33,7 @@
     "has_pages": false,
     "has_discussions": false
   },
-  "collected_at": "2026-11-29T03:48:18Z",
+  "collected_at": "2026-11-30T04:17:33Z",
   "metadata_history": [
     {
       "date": "2026-07-20",
@@ -1082,6 +1082,14 @@
       "watchers": 0,
       "open_issues_and_pulls": 0,
       "size_kb": 9
+    },
+    {
+      "date": "2026-11-30",
+      "stars": 0,
+      "forks": 0,
+      "watchers": 0,
+      "open_issues_and_pulls": 0,
+      "size_kb": 9
     }
   ],
   "languages": {
@@ -1953,6 +1961,11 @@
         "timestamp": "2026-11-27T00:00:00Z",
         "count": 0,
         "uniques": 0
+      },
+      {
+        "timestamp": "2026-11-28T00:00:00Z",
+        "count": 0,
+        "uniques": 0
       }
     ],
     "clones": [
@@ -2685,6 +2698,11 @@
         "timestamp": "2026-11-27T00:00:00Z",
         "count": 0,
         "uniques": 0
+      },
+      {
+        "timestamp": "2026-11-28T00:00:00Z",
+        "count": 0,
+        "uniques": 0
       }
     ],
     "popular_paths": [
@@ -3342,6 +3360,11 @@
         "date": "2026-11-29",
         "captured_at": "2026-11-29T03:48:18Z",
         "items": []
+      },
+      {
+        "date": "2026-11-30",
+        "captured_at": "2026-11-30T04:17:33Z",
+        "items": []
       }
     ],
     "popular_referrers": [
@@ -3998,6 +4021,11 @@
       {
         "date": "2026-11-29",
         "captured_at": "2026-11-29T03:48:18Z",
+        "items": []
+      },
+      {
+        "date": "2026-11-30",
+        "captured_at": "2026-11-30T04:17:33Z",
         "items": []
       }
     ]

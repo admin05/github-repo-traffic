@@ -33,7 +33,7 @@
     "has_pages": false,
     "has_discussions": false
   },
-  "collected_at": "2026-11-29T03:48:18Z",
+  "collected_at": "2026-11-30T04:17:33Z",
   "metadata_history": [
     {
       "date": "2026-11-11",
@@ -181,6 +181,14 @@
     },
     {
       "date": "2026-11-29",
+      "stars": 0,
+      "forks": 0,
+      "watchers": 0,
+      "open_issues_and_pulls": 0,
+      "size_kb": 17
+    },
+    {
+      "date": "2026-11-30",
       "stars": 0,
       "forks": 0,
       "watchers": 0,
@@ -477,6 +485,11 @@
         "timestamp": "2026-11-27T00:00:00Z",
         "count": 0,
         "uniques": 0
+      },
+      {
+        "timestamp": "2026-11-28T00:00:00Z",
+        "count": 0,
+        "uniques": 0
       }
     ],
     "clones": [
@@ -629,6 +642,11 @@
         "timestamp": "2026-11-27T00:00:00Z",
         "count": 1,
         "uniques": 1
+      },
+      {
+        "timestamp": "2026-11-28T00:00:00Z",
+        "count": 0,
+        "uniques": 0
       }
     ],
     "popular_paths": [
@@ -810,6 +828,18 @@
             "uniques": 2
           }
         ]
+      },
+      {
+        "date": "2026-11-30",
+        "captured_at": "2026-11-30T04:17:33Z",
+        "items": [
+          {
+            "path": "/admin05/xiaoheihe",
+            "title": "Overview",
+            "count": 2,
+            "uniques": 2
+          }
+        ]
       }
     ],
     "popular_referrers": [
@@ -972,6 +1002,17 @@
       {
         "date": "2026-11-29",
         "captured_at": "2026-11-29T03:48:18Z",
+        "items": [
+          {
+            "referrer": "github.com",
+            "count": 2,
+            "uniques": 2
+          }
+        ]
+      },
+      {
+        "date": "2026-11-30",
+        "captured_at": "2026-11-30T04:17:33Z",
         "items": [
           {
             "referrer": "github.com",
