@@ -33,7 +33,7 @@
     "has_pages": false,
     "has_discussions": false
   },
-  "collected_at": "2026-12-04T11:34:01Z",
+  "collected_at": "2026-12-05T04:28:52Z",
   "metadata_history": [
     {
       "date": "2026-07-20",
@@ -1117,6 +1117,14 @@
     },
     {
       "date": "2026-12-04",
+      "stars": 0,
+      "forks": 0,
+      "watchers": 0,
+      "open_issues_and_pulls": 0,
+      "size_kb": 6
+    },
+    {
+      "date": "2026-12-05",
       "stars": 0,
       "forks": 0,
       "watchers": 0,
@@ -3635,6 +3643,18 @@
             "uniques": 2
           }
         ]
+      },
+      {
+        "date": "2026-12-05",
+        "captured_at": "2026-12-05T04:28:52Z",
+        "items": [
+          {
+            "path": "/admin05/ninebot",
+            "title": "Overview",
+            "count": 2,
+            "uniques": 2
+          }
+        ]
       }
     ],
     "popular_referrers": [
@@ -4454,6 +4474,17 @@
       {
         "date": "2026-12-04",
         "captured_at": "2026-12-04T11:34:01Z",
+        "items": [
+          {
+            "referrer": "Bing",
+            "count": 1,
+            "uniques": 1
+          }
+        ]
+      },
+      {
+        "date": "2026-12-05",
+        "captured_at": "2026-12-05T04:28:52Z",
         "items": [
           {
             "referrer": "Bing",

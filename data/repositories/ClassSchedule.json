@@ -33,7 +33,7 @@
     "has_pages": false,
     "has_discussions": false
   },
-  "collected_at": "2026-12-04T11:34:01Z",
+  "collected_at": "2026-12-05T04:28:52Z",
   "metadata_history": [
     {
       "date": "2026-07-20",
@@ -1122,6 +1122,14 @@
       "watchers": 0,
       "open_issues_and_pulls": 0,
       "size_kb": 330347
+    },
+    {
+      "date": "2026-12-05",
+      "stars": 0,
+      "forks": 0,
+      "watchers": 0,
+      "open_issues_and_pulls": 0,
+      "size_kb": 330347
     }
   ],
   "languages": {
@@ -1188,8 +1196,8 @@
       0,
       0,
       10,
-      8,
-      1,
+      9,
+      0,
       0,
       0,
       0,
@@ -1242,8 +1250,8 @@
       0,
       0,
       0,
-      1,
-      1,
+      2,
+      0,
       0,
       0,
       0,
@@ -3471,6 +3479,11 @@
         "date": "2026-12-04",
         "captured_at": "2026-12-04T11:34:01Z",
         "items": []
+      },
+      {
+        "date": "2026-12-05",
+        "captured_at": "2026-12-05T04:28:52Z",
+        "items": []
       }
     ],
     "popular_referrers": [
@@ -4152,6 +4165,11 @@
       {
         "date": "2026-12-04",
         "captured_at": "2026-12-04T11:34:01Z",
+        "items": []
+      },
+      {
+        "date": "2026-12-05",
+        "captured_at": "2026-12-05T04:28:52Z",
         "items": []
       }
     ]
