@@ -33,7 +33,7 @@
     "has_pages": false,
     "has_discussions": false
   },
-  "collected_at": "2026-12-06T04:01:20Z",
+  "collected_at": "2026-12-07T04:20:21Z",
   "metadata_history": [
     {
       "date": "2026-11-12",
@@ -229,6 +229,14 @@
     },
     {
       "date": "2026-12-06",
+      "stars": 0,
+      "forks": 0,
+      "watchers": 0,
+      "open_issues_and_pulls": 0,
+      "size_kb": 3
+    },
+    {
+      "date": "2026-12-07",
       "stars": 0,
       "forks": 0,
       "watchers": 0,
@@ -555,6 +563,11 @@
         "timestamp": "2026-12-04T00:00:00Z",
         "count": 0,
         "uniques": 0
+      },
+      {
+        "timestamp": "2026-12-05T00:00:00Z",
+        "count": 0,
+        "uniques": 0
       }
     ],
     "clones": [
@@ -737,6 +750,11 @@
         "timestamp": "2026-12-04T00:00:00Z",
         "count": 3,
         "uniques": 3
+      },
+      {
+        "timestamp": "2026-12-05T00:00:00Z",
+        "count": 1,
+        "uniques": 1
       }
     ],
     "popular_paths": [
@@ -1004,6 +1022,18 @@
             "uniques": 2
           }
         ]
+      },
+      {
+        "date": "2026-12-07",
+        "captured_at": "2026-12-07T04:20:21Z",
+        "items": [
+          {
+            "path": "/admin05/12315-enable-paste",
+            "title": "Overview",
+            "count": 2,
+            "uniques": 2
+          }
+        ]
       }
     ],
     "popular_referrers": [
@@ -1214,6 +1244,11 @@
       {
         "date": "2026-12-06",
         "captured_at": "2026-12-06T04:01:20Z",
+        "items": []
+      },
+      {
+        "date": "2026-12-07",
+        "captured_at": "2026-12-07T04:20:21Z",
         "items": []
       }
     ]
