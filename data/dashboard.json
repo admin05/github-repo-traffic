@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
   "owner": "admin05",
-  "generated_at": "2026-12-08T08:18:27Z",
+  "generated_at": "2026-12-09T07:43:39Z",
   "repository_count": 36,
   "repositories": [
     {
@@ -241,8 +241,8 @@
           "uniques": 53
         },
         "clones_14d": {
-          "count": 7,
-          "uniques": 6
+          "count": 6,
+          "uniques": 5
         },
         "first_archived_date": "2026-07-05",
         "latest_popular_paths": [],
@@ -313,8 +313,8 @@
         0,
         0,
         0,
-        4,
-        1,
+        5,
+        0,
         0,
         0,
         0,
@@ -361,8 +361,8 @@
           "uniques": 49
         },
         "clones_14d": {
-          "count": 8,
-          "uniques": 7
+          "count": 7,
+          "uniques": 6
         },
         "first_archived_date": "2026-07-05",
         "latest_popular_paths": [],
@@ -481,8 +481,8 @@
           "uniques": 31
         },
         "clones_14d": {
-          "count": 7,
-          "uniques": 5
+          "count": 6,
+          "uniques": 4
         },
         "first_archived_date": "2026-07-05",
         "latest_popular_paths": [],
@@ -575,13 +575,13 @@
         0,
         0,
         0,
-        59,
-        36,
+        67,
+        28,
         0,
         0,
         0,
         0,
-        23
+        33
       ],
       "community_health_percentage": 14,
       "counts": {
@@ -683,17 +683,17 @@
         0,
         0,
         8,
-        3,
         8,
+        3,
         0,
         0,
         0,
         0,
         0,
         0,
-        2,
-        13,
-        18,
+        3,
+        20,
+        10,
         0,
         0,
         0,
@@ -729,8 +729,8 @@
           "uniques": 239
         },
         "clones_14d": {
-          "count": 20,
-          "uniques": 18
+          "count": 18,
+          "uniques": 16
         },
         "first_archived_date": "2026-07-05",
         "latest_popular_paths": [],
@@ -803,20 +803,20 @@
         15,
         5,
         7,
+        1,
+        5,
+        1,
+        0,
+        0,
+        0,
+        5,
+        8,
+        1,
+        8,
+        14,
         0,
         6,
-        1,
-        0,
-        0,
-        0,
-        0,
-        10,
-        3,
-        9,
-        12,
-        2,
-        1,
-        12,
+        7,
         0,
         0,
         0,
@@ -851,8 +851,8 @@
           "uniques": 173
         },
         "clones_14d": {
-          "count": 15,
-          "uniques": 11
+          "count": 8,
+          "uniques": 6
         },
         "first_archived_date": "2026-07-05",
         "latest_popular_paths": [],
@@ -948,8 +948,8 @@
         0,
         0,
         0,
-        6,
-        33,
+        29,
+        10,
         0,
         0,
         0,
@@ -1074,8 +1074,8 @@
         0,
         25,
         0,
-        4,
-        3,
+        5,
+        2,
         0,
         0,
         0,
@@ -1219,12 +1219,12 @@
           "uniques": 1
         },
         "clones_all_time": {
-          "count": 23,
-          "uniques": 22
+          "count": 24,
+          "uniques": 23
         },
         "clones_14d": {
-          "count": 1,
-          "uniques": 1
+          "count": 2,
+          "uniques": 2
         },
         "first_archived_date": "2026-07-05",
         "latest_popular_paths": [
@@ -1346,8 +1346,8 @@
           "uniques": 0
         },
         "clones_all_time": {
-          "count": 48,
-          "uniques": 44
+          "count": 49,
+          "uniques": 45
         },
         "clones_14d": {
           "count": 5,
@@ -1422,8 +1422,8 @@
         0,
         0,
         0,
-        0,
         2,
+        0,
         0,
         0,
         0,
@@ -1470,8 +1470,8 @@
           "uniques": 49
         },
         "clones_14d": {
-          "count": 6,
-          "uniques": 5
+          "count": 5,
+          "uniques": 4
         },
         "first_archived_date": "2026-07-05",
         "latest_popular_paths": [],
@@ -1545,19 +1545,19 @@
         0,
         0,
         3,
-        1,
-        4,
-        4,
-        1,
+        2,
+        3,
         4,
         2,
+        4,
+        1,
+        1,
+        0,
         0,
         1,
         0,
         1,
         0,
-        0,
-        1,
         0,
         1,
         2,
@@ -1584,8 +1584,8 @@
           "uniques": 1
         },
         "clones_all_time": {
-          "count": 393,
-          "uniques": 319
+          "count": 396,
+          "uniques": 322
         },
         "clones_14d": {
           "count": 33,
@@ -1655,8 +1655,8 @@
       "license": "MIT",
       "created_at": "2026-07-20T02:42:54Z",
       "updated_at": "2026-11-12T04:55:49Z",
-      "pushed_at": "2026-12-07T04:22:03Z",
-      "size_kb": 957,
+      "pushed_at": "2026-12-08T08:20:27Z",
+      "size_kb": 966,
       "stars": 0,
       "forks": 0,
       "watchers": 0,
@@ -1702,11 +1702,11 @@
         0,
         0,
         0,
-        9,
+        10,
+        7,
         7,
         7,
         8,
-        7,
         7,
         6,
         7,
@@ -1742,12 +1742,12 @@
           "uniques": 0
         },
         "clones_all_time": {
-          "count": 1352,
-          "uniques": 874
+          "count": 1355,
+          "uniques": 877
         },
         "clones_14d": {
-          "count": 138,
-          "uniques": 93
+          "count": 123,
+          "uniques": 85
         },
         "first_archived_date": "2026-07-07",
         "latest_popular_paths": [],
@@ -1816,8 +1816,8 @@
         0,
         0,
         0,
-        1,
-        1,
+        2,
+        0,
         0,
         0,
         0,
@@ -1852,12 +1852,12 @@
       },
       "traffic": {
         "views_all_time": {
-          "count": 52,
-          "uniques": 31
+          "count": 53,
+          "uniques": 32
         },
         "views_14d": {
-          "count": 5,
-          "uniques": 4
+          "count": 6,
+          "uniques": 5
         },
         "clones_all_time": {
           "count": 43,
@@ -1872,8 +1872,8 @@
           {
             "path": "/admin05/Herobrine-Mirror-Monster-Release",
             "title": "Overview",
-            "count": 5,
-            "uniques": 4
+            "count": 6,
+            "uniques": 5
           }
         ],
         "latest_popular_referrers": []
@@ -1967,8 +1967,8 @@
         0,
         0,
         0,
-        0,
-        77,
+        3,
+        74,
         0,
         0,
         0,
@@ -2064,13 +2064,13 @@
         0,
         0,
         0,
+        3,
+        0,
         1,
+        0,
+        0,
         2,
         1,
-        0,
-        0,
-        0,
-        3,
         0,
         0,
         0,
@@ -2331,8 +2331,8 @@
         0,
         0,
         0,
-        0,
         4,
+        0,
         0
       ],
       "community_health_percentage": 14,
@@ -2357,8 +2357,8 @@
           "uniques": 64
         },
         "clones_14d": {
-          "count": 18,
-          "uniques": 15
+          "count": 14,
+          "uniques": 14
         },
         "first_archived_date": "2026-11-11",
         "latest_popular_paths": [],
@@ -2599,8 +2599,8 @@
           "uniques": 46
         },
         "clones_14d": {
-          "count": 4,
-          "uniques": 4
+          "count": 3,
+          "uniques": 3
         },
         "first_archived_date": "2026-07-05",
         "latest_popular_paths": [
@@ -2796,13 +2796,13 @@
         0,
         0,
         0,
-        17,
-        4,
+        20,
         3,
-        0,
+        1,
         3,
         0,
         2,
+        0,
         1,
         0,
         0,
@@ -2820,8 +2820,8 @@
         0,
         0,
         0,
-        9,
-        1,
+        10,
+        0,
         0,
         0,
         0
@@ -2848,8 +2848,8 @@
           "uniques": 170
         },
         "clones_14d": {
-          "count": 24,
-          "uniques": 20
+          "count": 17,
+          "uniques": 15
         },
         "first_archived_date": "2026-07-05",
         "latest_popular_paths": [],
@@ -2921,8 +2921,8 @@
         0,
         0,
         0,
-        0,
-        3,
+        2,
+        1,
         0,
         0,
         0,
@@ -2968,25 +2968,19 @@
           "uniques": 58
         },
         "clones_14d": {
-          "count": 7,
-          "uniques": 6
+          "count": 5,
+          "uniques": 4
         },
         "first_archived_date": "2026-07-05",
         "latest_popular_paths": [
           {
             "path": "/admin05/ninebot",
             "title": "Overview",
-            "count": 2,
-            "uniques": 2
-          }
-        ],
-        "latest_popular_referrers": [
-          {
-            "referrer": "Bing",
             "count": 1,
             "uniques": 1
           }
-        ]
+        ],
+        "latest_popular_referrers": []
       },
       "data_file": "data/repositories/ninebot.json",
       "collection_errors": []
@@ -3054,8 +3048,8 @@
         0,
         0,
         0,
-        0,
-        11,
+        8,
+        3,
         0,
         0,
         0,
@@ -3101,8 +3095,8 @@
           "uniques": 67
         },
         "clones_14d": {
-          "count": 8,
-          "uniques": 7
+          "count": 6,
+          "uniques": 5
         },
         "first_archived_date": "2026-07-05",
         "latest_popular_paths": [],
@@ -3330,12 +3324,12 @@
       },
       "traffic": {
         "views_all_time": {
-          "count": 4,
-          "uniques": 4
+          "count": 5,
+          "uniques": 5
         },
         "views_14d": {
-          "count": 2,
-          "uniques": 2
+          "count": 3,
+          "uniques": 3
         },
         "clones_all_time": {
           "count": 37,
@@ -3352,6 +3346,12 @@
             "title": "/blob/main/README.md",
             "count": 2,
             "uniques": 2
+          },
+          {
+            "path": "/admin05/Python",
+            "title": "Overview",
+            "count": 1,
+            "uniques": 1
           }
         ],
         "latest_popular_referrers": []
@@ -3417,8 +3417,8 @@
         0,
         0,
         0,
-        0,
         3,
+        0,
         0,
         0,
         0,
@@ -3589,8 +3589,8 @@
           "uniques": 46
         },
         "clones_14d": {
-          "count": 4,
-          "uniques": 4
+          "count": 3,
+          "uniques": 3
         },
         "first_archived_date": "2026-07-05",
         "latest_popular_paths": [],
@@ -3777,11 +3777,11 @@
         0,
         0,
         0,
-        4,
-        2,
+        6,
         0,
         0,
         1,
+        0,
         0,
         0,
         0,
@@ -3829,8 +3829,8 @@
           "uniques": 45
         },
         "clones_14d": {
-          "count": 5,
-          "uniques": 5
+          "count": 4,
+          "uniques": 4
         },
         "first_archived_date": "2026-07-05",
         "latest_popular_paths": [],
@@ -3945,12 +3945,12 @@
           "uniques": 0
         },
         "clones_all_time": {
-          "count": 25,
-          "uniques": 25
+          "count": 26,
+          "uniques": 26
         },
         "clones_14d": {
-          "count": 3,
-          "uniques": 3
+          "count": 4,
+          "uniques": 4
         },
         "first_archived_date": "2026-07-05",
         "latest_popular_paths": [],
@@ -4189,8 +4189,8 @@
           "uniques": 45
         },
         "clones_14d": {
-          "count": 8,
-          "uniques": 7
+          "count": 7,
+          "uniques": 6
         },
         "first_archived_date": "2026-07-05",
         "latest_popular_paths": [],
