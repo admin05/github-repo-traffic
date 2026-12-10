@@ -33,7 +33,7 @@
     "has_pages": false,
     "has_discussions": false
   },
-  "collected_at": "2026-12-09T07:43:39Z",
+  "collected_at": "2026-12-10T11:19:55Z",
   "metadata_history": [
     {
       "date": "2026-07-20",
@@ -1162,6 +1162,14 @@
       "watchers": 0,
       "open_issues_and_pulls": 0,
       "size_kb": 584729
+    },
+    {
+      "date": "2026-12-10",
+      "stars": 0,
+      "forks": 0,
+      "watchers": 0,
+      "open_issues_and_pulls": 0,
+      "size_kb": 584729
     }
   ],
   "languages": {},
@@ -1229,14 +1237,14 @@
       0,
       0,
       0,
-      0,
       3,
-      2,
-      3,
-      4,
-      2,
-      4,
       1,
+      2,
+      2,
+      4,
+      3,
+      4,
+      0,
       1,
       0,
       0,
@@ -4013,6 +4021,42 @@
             "uniques": 1
           }
         ]
+      },
+      {
+        "date": "2026-12-10",
+        "captured_at": "2026-12-10T11:19:55Z",
+        "items": [
+          {
+            "path": "/admin05/gaokaomath-archive/blob/main/普通高考/1977/初试/1977黑龙江初试.pdf",
+            "title": "/blob/main/普通高考/1977/初试/1977黑龙江初试.pdf",
+            "count": 1,
+            "uniques": 1
+          },
+          {
+            "path": "/admin05/gaokaomath-archive/blob/main/普通高考/1978/1978(5,6选做一题,文科不做第7题).pdf",
+            "title": "/blob/main/普通高考/1978/1978(5,6选做一题,文科不做第7题).pdf",
+            "count": 1,
+            "uniques": 1
+          },
+          {
+            "path": "/admin05/gaokaomath-archive/tree/main/普通高考",
+            "title": "/tree/main/普通高考",
+            "count": 1,
+            "uniques": 1
+          },
+          {
+            "path": "/admin05/gaokaomath-archive/tree/main/普通高考/1977/初试",
+            "title": "/tree/main/普通高考/1977/初试",
+            "count": 1,
+            "uniques": 1
+          },
+          {
+            "path": "/admin05/gaokaomath-archive/tree/main/普通高考/1978",
+            "title": "/tree/main/普通高考/1978",
+            "count": 1,
+            "uniques": 1
+          }
+        ]
       }
     ],
     "popular_referrers": [
@@ -5035,6 +5079,17 @@
       {
         "date": "2026-12-09",
         "captured_at": "2026-12-09T07:43:39Z",
+        "items": [
+          {
+            "referrer": "Bing",
+            "count": 1,
+            "uniques": 1
+          }
+        ]
+      },
+      {
+        "date": "2026-12-10",
+        "captured_at": "2026-12-10T11:19:55Z",
         "items": [
           {
             "referrer": "Bing",

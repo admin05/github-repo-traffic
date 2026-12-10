@@ -33,7 +33,7 @@
     "has_pages": false,
     "has_discussions": false
   },
-  "collected_at": "2026-12-09T07:43:39Z",
+  "collected_at": "2026-12-10T11:19:55Z",
   "metadata_history": [
     {
       "date": "2026-12-08",
@@ -45,6 +45,14 @@
     },
     {
       "date": "2026-12-09",
+      "stars": 1,
+      "forks": 0,
+      "watchers": 0,
+      "open_issues_and_pulls": 0,
+      "size_kb": 264599
+    },
+    {
+      "date": "2026-12-10",
       "stars": 1,
       "forks": 0,
       "watchers": 0,
@@ -131,8 +139,8 @@
       0,
       0,
       0,
-      67,
-      28,
+      76,
+      19,
       0,
       0,
       0,
@@ -263,8 +271,8 @@
       },
       {
         "timestamp": "2026-12-08T00:00:00Z",
-        "count": 0,
-        "uniques": 0
+        "count": 8,
+        "uniques": 2
       },
       {
         "timestamp": "2026-12-09T00:00:00Z",
@@ -340,8 +348,8 @@
       },
       {
         "timestamp": "2026-12-08T00:00:00Z",
-        "count": 0,
-        "uniques": 0
+        "count": 12,
+        "uniques": 10
       },
       {
         "timestamp": "2026-12-09T00:00:00Z",
@@ -359,6 +367,42 @@
         "date": "2026-12-09",
         "captured_at": "2026-12-09T07:43:39Z",
         "items": []
+      },
+      {
+        "date": "2026-12-10",
+        "captured_at": "2026-12-10T11:19:55Z",
+        "items": [
+          {
+            "path": "/admin05/ck2-macos-chinese-patch",
+            "title": "Overview",
+            "count": 4,
+            "uniques": 2
+          },
+          {
+            "path": "/admin05/ck2-macos-chinese-patch/blob/main/docs/standalone-mod.md",
+            "title": "/blob/main/docs/standalone-mod.md",
+            "count": 1,
+            "uniques": 1
+          },
+          {
+            "path": "/admin05/ck2-macos-chinese-patch/branches",
+            "title": "/branches",
+            "count": 1,
+            "uniques": 1
+          },
+          {
+            "path": "/admin05/ck2-macos-chinese-patch/fork",
+            "title": "/fork",
+            "count": 1,
+            "uniques": 1
+          },
+          {
+            "path": "/admin05/ck2-macos-chinese-patch/releases/tag/runtime-v1.0.0",
+            "title": "/releases/tag/runtime-v1.0.0",
+            "count": 1,
+            "uniques": 1
+          }
+        ]
       }
     ],
     "popular_referrers": [
@@ -371,6 +415,17 @@
         "date": "2026-12-09",
         "captured_at": "2026-12-09T07:43:39Z",
         "items": []
+      },
+      {
+        "date": "2026-12-10",
+        "captured_at": "2026-12-10T11:19:55Z",
+        "items": [
+          {
+            "referrer": "github.com",
+            "count": 2,
+            "uniques": 2
+          }
+        ]
       }
     ]
   },

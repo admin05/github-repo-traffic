@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
   "owner": "admin05",
-  "generated_at": "2026-12-09T07:43:39Z",
+  "generated_at": "2026-12-10T11:19:55Z",
   "repository_count": 36,
   "repositories": [
     {
@@ -110,12 +110,12 @@
           "uniques": 2
         },
         "clones_all_time": {
-          "count": 45,
-          "uniques": 38
+          "count": 46,
+          "uniques": 39
         },
         "clones_14d": {
-          "count": 20,
-          "uniques": 17
+          "count": 13,
+          "uniques": 12
         },
         "first_archived_date": "2026-10-30",
         "latest_popular_paths": [
@@ -193,8 +193,8 @@
         0,
         0,
         0,
-        0,
-        32,
+        2,
+        30,
         0,
         0,
         0,
@@ -575,8 +575,8 @@
         0,
         0,
         0,
-        67,
-        28,
+        76,
+        19,
         0,
         0,
         0,
@@ -593,24 +593,61 @@
       },
       "traffic": {
         "views_all_time": {
-          "count": 0,
-          "uniques": 0
+          "count": 8,
+          "uniques": 2
         },
         "views_14d": {
-          "count": 0,
-          "uniques": 0
+          "count": 8,
+          "uniques": 2
         },
         "clones_all_time": {
-          "count": 0,
-          "uniques": 0
+          "count": 12,
+          "uniques": 10
         },
         "clones_14d": {
-          "count": 0,
-          "uniques": 0
+          "count": 12,
+          "uniques": 10
         },
         "first_archived_date": "2026-11-25",
-        "latest_popular_paths": [],
-        "latest_popular_referrers": []
+        "latest_popular_paths": [
+          {
+            "path": "/admin05/ck2-macos-chinese-patch",
+            "title": "Overview",
+            "count": 4,
+            "uniques": 2
+          },
+          {
+            "path": "/admin05/ck2-macos-chinese-patch/blob/main/docs/standalone-mod.md",
+            "title": "/blob/main/docs/standalone-mod.md",
+            "count": 1,
+            "uniques": 1
+          },
+          {
+            "path": "/admin05/ck2-macos-chinese-patch/branches",
+            "title": "/branches",
+            "count": 1,
+            "uniques": 1
+          },
+          {
+            "path": "/admin05/ck2-macos-chinese-patch/fork",
+            "title": "/fork",
+            "count": 1,
+            "uniques": 1
+          },
+          {
+            "path": "/admin05/ck2-macos-chinese-patch/releases/tag/runtime-v1.0.0",
+            "title": "/releases/tag/runtime-v1.0.0",
+            "count": 1,
+            "uniques": 1
+          }
+        ],
+        "latest_popular_referrers": [
+          {
+            "referrer": "github.com",
+            "count": 2,
+            "uniques": 2
+          }
+        ]
       },
       "data_file": "data/repositories/ck2-macos-chinese-patch.json",
       "collection_errors": []
@@ -683,8 +720,8 @@
         0,
         0,
         8,
-        8,
-        3,
+        10,
+        1,
         0,
         0,
         0,
@@ -803,20 +840,20 @@
         15,
         5,
         7,
-        1,
-        5,
-        1,
-        0,
-        0,
-        0,
-        5,
-        8,
-        1,
-        8,
-        14,
-        0,
         6,
+        0,
+        1,
+        0,
+        0,
+        0,
+        5,
+        8,
+        3,
         7,
+        13,
+        0,
+        13,
+        0,
         0,
         0,
         0,
@@ -851,8 +888,8 @@
           "uniques": 173
         },
         "clones_14d": {
-          "count": 8,
-          "uniques": 6
+          "count": 7,
+          "uniques": 5
         },
         "first_archived_date": "2026-07-05",
         "latest_popular_paths": [],
@@ -948,8 +985,8 @@
         0,
         0,
         0,
-        29,
-        10,
+        39,
+        0,
         0,
         0,
         0,
@@ -1074,8 +1111,8 @@
         0,
         25,
         0,
-        5,
-        2,
+        7,
+        0,
         0,
         0,
         0,
@@ -1298,8 +1335,8 @@
         0,
         0,
         0,
-        0,
         13,
+        0,
         0,
         0,
         0,
@@ -1350,8 +1387,8 @@
           "uniques": 45
         },
         "clones_14d": {
-          "count": 5,
-          "uniques": 4
+          "count": 3,
+          "uniques": 3
         },
         "first_archived_date": "2026-07-05",
         "latest_popular_paths": [],
@@ -1543,14 +1580,14 @@
         0,
         0,
         0,
-        0,
         3,
-        2,
-        3,
-        4,
-        2,
-        4,
         1,
+        2,
+        2,
+        4,
+        3,
+        4,
+        0,
         1,
         0,
         0,
@@ -1588,8 +1625,8 @@
           "uniques": 322
         },
         "clones_14d": {
-          "count": 33,
-          "uniques": 29
+          "count": 32,
+          "uniques": 28
         },
         "first_archived_date": "2026-07-05",
         "latest_popular_paths": [
@@ -1655,8 +1692,8 @@
       "license": "MIT",
       "created_at": "2026-07-20T02:42:54Z",
       "updated_at": "2026-11-12T04:55:49Z",
-      "pushed_at": "2026-12-08T08:20:27Z",
-      "size_kb": 966,
+      "pushed_at": "2026-12-09T07:45:27Z",
+      "size_kb": 974,
       "stars": 0,
       "forks": 0,
       "watchers": 0,
@@ -1702,13 +1739,13 @@
         0,
         0,
         0,
-        10,
+        11,
         7,
         7,
         7,
         8,
-        7,
         6,
+        7,
         7,
         7,
         7,
@@ -1746,8 +1783,8 @@
           "uniques": 877
         },
         "clones_14d": {
-          "count": 123,
-          "uniques": 85
+          "count": 117,
+          "uniques": 80
         },
         "first_archived_date": "2026-07-07",
         "latest_popular_paths": [],
@@ -1967,8 +2004,8 @@
         0,
         0,
         0,
-        3,
-        74,
+        15,
+        62,
         0,
         0,
         0,
@@ -1996,8 +2033,8 @@
           "uniques": 17
         },
         "clones_14d": {
-          "count": 5,
-          "uniques": 5
+          "count": 4,
+          "uniques": 4
         },
         "first_archived_date": "2026-10-29",
         "latest_popular_paths": [],
@@ -2077,8 +2114,8 @@
         0,
         0,
         0,
-        0,
         1,
+        0,
         1,
         0,
         0,
@@ -2233,12 +2270,12 @@
           "uniques": 0
         },
         "clones_all_time": {
-          "count": 30,
-          "uniques": 27
+          "count": 31,
+          "uniques": 28
         },
         "clones_14d": {
-          "count": 3,
-          "uniques": 3
+          "count": 4,
+          "uniques": 4
         },
         "first_archived_date": "2026-07-05",
         "latest_popular_paths": [],
@@ -2357,8 +2394,8 @@
           "uniques": 64
         },
         "clones_14d": {
-          "count": 14,
-          "uniques": 14
+          "count": 12,
+          "uniques": 12
         },
         "first_archived_date": "2026-11-11",
         "latest_popular_paths": [],
@@ -2549,8 +2586,8 @@
         0,
         0,
         0,
-        0,
-        8,
+        7,
+        1,
         7,
         0,
         0,
@@ -2674,8 +2711,8 @@
         0,
         0,
         0,
-        0,
         1,
+        0,
         0,
         0,
         0,
@@ -2689,8 +2726,8 @@
         0,
         0,
         0,
-        1,
-        4,
+        5,
+        0,
         0,
         0,
         0,
@@ -2795,8 +2832,8 @@
         0,
         0,
         0,
-        0,
-        20,
+        1,
+        19,
         3,
         1,
         3,
@@ -2819,8 +2856,8 @@
         0,
         0,
         0,
-        0,
-        10,
+        7,
+        3,
         0,
         0,
         0,
@@ -2848,8 +2885,8 @@
           "uniques": 170
         },
         "clones_14d": {
-          "count": 17,
-          "uniques": 15
+          "count": 10,
+          "uniques": 9
         },
         "first_archived_date": "2026-07-05",
         "latest_popular_paths": [],
@@ -2921,8 +2958,8 @@
         0,
         0,
         0,
-        2,
-        1,
+        3,
+        0,
         0,
         0,
         0,
@@ -3048,8 +3085,8 @@
         0,
         0,
         0,
-        8,
-        3,
+        9,
+        2,
         0,
         0,
         0,
@@ -3215,8 +3252,8 @@
           "uniques": 63
         },
         "clones_14d": {
-          "count": 4,
-          "uniques": 3
+          "count": 3,
+          "uniques": 2
         },
         "first_archived_date": "2026-10-13",
         "latest_popular_paths": [],
@@ -4139,8 +4176,8 @@
         0,
         0,
         2,
-        0,
-        26,
+        6,
+        20,
         8,
         0,
         0,
@@ -4281,9 +4318,9 @@
         0,
         0,
         0,
-        0,
         9,
-        5,
+        3,
+        2,
         0,
         0
       ],
@@ -4309,8 +4346,8 @@
           "uniques": 111
         },
         "clones_14d": {
-          "count": 9,
-          "uniques": 9
+          "count": 8,
+          "uniques": 8
         },
         "first_archived_date": "2026-10-29",
         "latest_popular_paths": [],
@@ -4425,12 +4462,12 @@
           "uniques": 0
         },
         "clones_all_time": {
-          "count": 105,
-          "uniques": 62
+          "count": 106,
+          "uniques": 63
         },
         "clones_14d": {
-          "count": 9,
-          "uniques": 9
+          "count": 10,
+          "uniques": 10
         },
         "first_archived_date": "2026-10-30",
         "latest_popular_paths": [],
