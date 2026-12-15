@@ -16,13 +16,13 @@
     "fork": false,
     "is_template": false,
     "default_branch": "main",
-    "language": null,
+    "language": "TeX",
     "topics": [],
     "license": "CC-BY-4.0",
     "created_at": "2026-07-15T08:21:13Z",
-    "updated_at": "2026-11-08T22:52:53Z",
-    "pushed_at": "2026-12-03T20:10:30Z",
-    "size_kb": 584729,
+    "updated_at": "2026-12-15T14:39:31Z",
+    "pushed_at": "2026-12-15T14:39:22Z",
+    "size_kb": 585931,
     "stars": 0,
     "forks": 0,
     "watchers": 0,
@@ -33,7 +33,7 @@
     "has_pages": false,
     "has_discussions": false
   },
-  "collected_at": "2026-12-14T10:50:19Z",
+  "collected_at": "2026-12-15T16:51:47Z",
   "metadata_history": [
     {
       "date": "2026-07-20",
@@ -1202,9 +1202,19 @@
       "watchers": 0,
       "open_issues_and_pulls": 0,
       "size_kb": 584729
+    },
+    {
+      "date": "2026-12-15",
+      "stars": 0,
+      "forks": 0,
+      "watchers": 0,
+      "open_issues_and_pulls": 0,
+      "size_kb": 585931
     }
   ],
-  "languages": {},
+  "languages": {
+    "TeX": 166102
+  },
   "community": {
     "health_percentage": 28,
     "description": null,
@@ -1272,10 +1282,10 @@
       3,
       1,
       4,
-      3,
+      4,
       1,
       4,
-      3,
+      2,
       0,
       1,
       0,
@@ -4283,6 +4293,42 @@
             "uniques": 1
           }
         ]
+      },
+      {
+        "date": "2026-12-15",
+        "captured_at": "2026-12-15T16:51:47Z",
+        "items": [
+          {
+            "path": "/admin05/gaokaomath-archive/blob/main/普通高考/1977/初试/1977黑龙江初试.pdf",
+            "title": "/blob/main/普通高考/1977/初试/1977黑龙江初试.pdf",
+            "count": 1,
+            "uniques": 1
+          },
+          {
+            "path": "/admin05/gaokaomath-archive/blob/main/普通高考/1978/1978(5,6选做一题,文科不做第7题).pdf",
+            "title": "/blob/main/普通高考/1978/1978(5,6选做一题,文科不做第7题).pdf",
+            "count": 1,
+            "uniques": 1
+          },
+          {
+            "path": "/admin05/gaokaomath-archive/tree/main/普通高考",
+            "title": "/tree/main/普通高考",
+            "count": 1,
+            "uniques": 1
+          },
+          {
+            "path": "/admin05/gaokaomath-archive/tree/main/普通高考/1977/初试",
+            "title": "/tree/main/普通高考/1977/初试",
+            "count": 1,
+            "uniques": 1
+          },
+          {
+            "path": "/admin05/gaokaomath-archive/tree/main/普通高考/1978",
+            "title": "/tree/main/普通高考/1978",
+            "count": 1,
+            "uniques": 1
+          }
+        ]
       }
     ],
     "popular_referrers": [
@@ -5360,6 +5406,17 @@
       {
         "date": "2026-12-14",
         "captured_at": "2026-12-14T10:50:19Z",
+        "items": [
+          {
+            "referrer": "Bing",
+            "count": 1,
+            "uniques": 1
+          }
+        ]
+      },
+      {
+        "date": "2026-12-15",
+        "captured_at": "2026-12-15T16:51:47Z",
         "items": [
           {
             "referrer": "Bing",
