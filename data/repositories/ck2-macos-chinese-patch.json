@@ -33,7 +33,7 @@
     "has_pages": false,
     "has_discussions": false
   },
-  "collected_at": "2026-12-15T16:51:47Z",
+  "collected_at": "2026-12-16T10:13:28Z",
   "metadata_history": [
     {
       "date": "2026-12-08",
@@ -93,6 +93,14 @@
     },
     {
       "date": "2026-12-15",
+      "stars": 1,
+      "forks": 0,
+      "watchers": 0,
+      "open_issues_and_pulls": 0,
+      "size_kb": 264604
+    },
+    {
+      "date": "2026-12-16",
       "stars": 1,
       "forks": 0,
       "watchers": 0,
@@ -178,14 +186,14 @@
       0,
       0,
       0,
-      59,
-      36,
+      67,
+      28,
       0,
       0,
       0,
       0,
-      23,
-      10
+      33,
+      1
     ],
     "owner": [
       0,
@@ -338,6 +346,16 @@
         "timestamp": "2026-12-13T00:00:00Z",
         "count": 0,
         "uniques": 0
+      },
+      {
+        "timestamp": "2026-12-14T00:00:00Z",
+        "count": 0,
+        "uniques": 0
+      },
+      {
+        "timestamp": "2026-12-15T00:00:00Z",
+        "count": 17,
+        "uniques": 1
       }
     ],
     "clones": [
@@ -435,6 +453,16 @@
         "timestamp": "2026-12-13T00:00:00Z",
         "count": 0,
         "uniques": 0
+      },
+      {
+        "timestamp": "2026-12-14T00:00:00Z",
+        "count": 1,
+        "uniques": 1
+      },
+      {
+        "timestamp": "2026-12-15T00:00:00Z",
+        "count": 4,
+        "uniques": 3
       }
     ],
     "popular_paths": [
@@ -663,6 +691,72 @@
             "uniques": 1
           }
         ]
+      },
+      {
+        "date": "2026-12-16",
+        "captured_at": "2026-12-16T10:13:28Z",
+        "items": [
+          {
+            "path": "/admin05/ck2-macos-chinese-patch",
+            "title": "Overview",
+            "count": 6,
+            "uniques": 3
+          },
+          {
+            "path": "/admin05/ck2-macos-chinese-patch/blob/main/docs/standalone-mod.md",
+            "title": "/blob/main/docs/standalone-mod.md",
+            "count": 3,
+            "uniques": 2
+          },
+          {
+            "path": "/admin05/ck2-macos-chinese-patch/blob/main/native/prebuilt/standalone/ck2_chinese_ui_standalone.mod",
+            "title": "/blob/main/native/prebuilt/standalone/ck2_chinese_ui_standalone.mod",
+            "count": 3,
+            "uniques": 1
+          },
+          {
+            "path": "/admin05/ck2-macos-chinese-patch/blob/main/native/prebuilt/standalone/ck2_chinese_ui_standalone.zip",
+            "title": "/blob/main/native/prebuilt/standalone/ck2_chinese_ui_standalone.zip",
+            "count": 3,
+            "uniques": 1
+          },
+          {
+            "path": "/admin05/ck2-macos-chinese-patch/tree/main/native/prebuilt/standalone",
+            "title": "/tree/main/native/prebuilt/standalone",
+            "count": 3,
+            "uniques": 1
+          },
+          {
+            "path": "/admin05/ck2-macos-chinese-patch/releases/tag/runtime-v1.0.0",
+            "title": "/releases/tag/runtime-v1.0.0",
+            "count": 2,
+            "uniques": 2
+          },
+          {
+            "path": "/admin05/ck2-macos-chinese-patch/blob/main/README.md",
+            "title": "/blob/main/README.md",
+            "count": 1,
+            "uniques": 1
+          },
+          {
+            "path": "/admin05/ck2-macos-chinese-patch/branches",
+            "title": "/branches",
+            "count": 1,
+            "uniques": 1
+          },
+          {
+            "path": "/admin05/ck2-macos-chinese-patch/fork",
+            "title": "/fork",
+            "count": 1,
+            "uniques": 1
+          },
+          {
+            "path": "/admin05/ck2-macos-chinese-patch/tree/main/native",
+            "title": "/tree/main/native",
+            "count": 1,
+            "uniques": 1
+          }
+        ]
       }
     ],
     "popular_referrers": [
@@ -734,6 +828,17 @@
       {
         "date": "2026-12-15",
         "captured_at": "2026-12-15T16:51:47Z",
+        "items": [
+          {
+            "referrer": "github.com",
+            "count": 2,
+            "uniques": 2
+          }
+        ]
+      },
+      {
+        "date": "2026-12-16",
+        "captured_at": "2026-12-16T10:13:28Z",
         "items": [
           {
             "referrer": "github.com",

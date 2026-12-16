@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
   "owner": "admin05",
-  "generated_at": "2026-12-15T16:51:47Z",
+  "generated_at": "2026-12-16T10:13:28Z",
   "repository_count": 36,
   "repositories": [
     {
@@ -110,8 +110,8 @@
           "uniques": 0
         },
         "clones_all_time": {
-          "count": 46,
-          "uniques": 39
+          "count": 47,
+          "uniques": 40
         },
         "clones_14d": {
           "count": 8,
@@ -230,12 +230,12 @@
           "uniques": 0
         },
         "clones_all_time": {
-          "count": 58,
-          "uniques": 54
+          "count": 59,
+          "uniques": 55
         },
         "clones_14d": {
-          "count": 3,
-          "uniques": 3
+          "count": 4,
+          "uniques": 4
         },
         "first_archived_date": "2026-07-05",
         "latest_popular_paths": [],
@@ -305,8 +305,8 @@
         0,
         0,
         0,
-        4,
-        1,
+        5,
+        0,
         0,
         0,
         0,
@@ -567,14 +567,14 @@
         0,
         0,
         0,
-        59,
-        36,
+        67,
+        28,
         0,
         0,
         0,
         0,
-        23,
-        10
+        33,
+        1
       ],
       "community_health_percentage": 14,
       "counts": {
@@ -586,32 +586,62 @@
       },
       "traffic": {
         "views_all_time": {
-          "count": 8,
-          "uniques": 2
+          "count": 25,
+          "uniques": 3
         },
         "views_14d": {
-          "count": 8,
-          "uniques": 2
+          "count": 25,
+          "uniques": 3
         },
         "clones_all_time": {
-          "count": 38,
-          "uniques": 26
+          "count": 43,
+          "uniques": 30
         },
         "clones_14d": {
-          "count": 38,
-          "uniques": 26
+          "count": 43,
+          "uniques": 30
         },
         "first_archived_date": "2026-11-25",
         "latest_popular_paths": [
           {
             "path": "/admin05/ck2-macos-chinese-patch",
             "title": "Overview",
-            "count": 4,
-            "uniques": 2
+            "count": 6,
+            "uniques": 3
           },
           {
             "path": "/admin05/ck2-macos-chinese-patch/blob/main/docs/standalone-mod.md",
             "title": "/blob/main/docs/standalone-mod.md",
+            "count": 3,
+            "uniques": 2
+          },
+          {
+            "path": "/admin05/ck2-macos-chinese-patch/blob/main/native/prebuilt/standalone/ck2_chinese_ui_standalone.mod",
+            "title": "/blob/main/native/prebuilt/standalone/ck2_chinese_ui_standalone.mod",
+            "count": 3,
+            "uniques": 1
+          },
+          {
+            "path": "/admin05/ck2-macos-chinese-patch/blob/main/native/prebuilt/standalone/ck2_chinese_ui_standalone.zip",
+            "title": "/blob/main/native/prebuilt/standalone/ck2_chinese_ui_standalone.zip",
+            "count": 3,
+            "uniques": 1
+          },
+          {
+            "path": "/admin05/ck2-macos-chinese-patch/tree/main/native/prebuilt/standalone",
+            "title": "/tree/main/native/prebuilt/standalone",
+            "count": 3,
+            "uniques": 1
+          },
+          {
+            "path": "/admin05/ck2-macos-chinese-patch/releases/tag/runtime-v1.0.0",
+            "title": "/releases/tag/runtime-v1.0.0",
+            "count": 2,
+            "uniques": 2
+          },
+          {
+            "path": "/admin05/ck2-macos-chinese-patch/blob/main/README.md",
+            "title": "/blob/main/README.md",
             "count": 1,
             "uniques": 1
           },
@@ -628,8 +658,8 @@
             "uniques": 1
           },
           {
-            "path": "/admin05/ck2-macos-chinese-patch/releases/tag/runtime-v1.0.0",
-            "title": "/releases/tag/runtime-v1.0.0",
+            "path": "/admin05/ck2-macos-chinese-patch/tree/main/native",
+            "title": "/tree/main/native",
             "count": 1,
             "uniques": 1
           }
@@ -712,17 +742,17 @@
         0,
         0,
         8,
-        3,
         8,
+        3,
         0,
         0,
         0,
         0,
         0,
         0,
-        2,
-        13,
-        18,
+        3,
+        20,
+        10,
         0,
         0,
         0,
@@ -755,12 +785,12 @@
           "uniques": 0
         },
         "clones_all_time": {
-          "count": 339,
-          "uniques": 242
+          "count": 340,
+          "uniques": 243
         },
         "clones_14d": {
-          "count": 11,
-          "uniques": 10
+          "count": 10,
+          "uniques": 9
         },
         "first_archived_date": "2026-07-05",
         "latest_popular_paths": [],
@@ -832,20 +862,20 @@
         15,
         5,
         7,
+        1,
+        5,
+        1,
+        0,
+        0,
+        0,
+        5,
+        8,
+        1,
+        8,
+        14,
         0,
         6,
-        1,
-        0,
-        0,
-        0,
-        0,
-        10,
-        3,
-        9,
-        12,
-        2,
-        1,
-        12,
+        7,
         0,
         0,
         0,
@@ -877,12 +907,12 @@
           "uniques": 0
         },
         "clones_all_time": {
-          "count": 260,
-          "uniques": 174
+          "count": 262,
+          "uniques": 176
         },
         "clones_14d": {
-          "count": 7,
-          "uniques": 4
+          "count": 6,
+          "uniques": 5
         },
         "first_archived_date": "2026-07-05",
         "latest_popular_paths": [],
@@ -977,8 +1007,8 @@
         0,
         0,
         0,
-        6,
-        33,
+        29,
+        10,
         0,
         0,
         0,
@@ -1103,8 +1133,8 @@
         0,
         25,
         0,
-        4,
-        3,
+        5,
+        2,
         0,
         0,
         0,
@@ -1133,8 +1163,8 @@
           "uniques": 42
         },
         "clones_14d": {
-          "count": 4,
-          "uniques": 4
+          "count": 3,
+          "uniques": 3
         },
         "first_archived_date": "2026-10-15",
         "latest_popular_paths": [],
@@ -1376,12 +1406,12 @@
           "uniques": 2
         },
         "clones_all_time": {
-          "count": 50,
-          "uniques": 46
+          "count": 52,
+          "uniques": 48
         },
         "clones_14d": {
-          "count": 3,
-          "uniques": 3
+          "count": 5,
+          "uniques": 5
         },
         "first_archived_date": "2026-07-05",
         "latest_popular_paths": [
@@ -1470,8 +1500,8 @@
         0,
         0,
         0,
-        0,
         2,
+        0,
         0,
         0,
         0,
@@ -1515,12 +1545,12 @@
           "uniques": 0
         },
         "clones_all_time": {
-          "count": 51,
-          "uniques": 49
+          "count": 53,
+          "uniques": 51
         },
         "clones_14d": {
-          "count": 1,
-          "uniques": 1
+          "count": 3,
+          "uniques": 3
         },
         "first_archived_date": "2026-07-05",
         "latest_popular_paths": [],
@@ -1595,19 +1625,19 @@
         0,
         0,
         3,
-        1,
-        4,
-        4,
-        1,
+        2,
+        3,
         4,
         2,
+        4,
+        1,
+        1,
+        0,
         0,
         1,
         0,
         1,
         0,
-        0,
-        1,
         0,
         1,
         2,
@@ -1615,7 +1645,7 @@
         0,
         0,
         1,
-        0
+        1
       ],
       "community_health_percentage": 28,
       "counts": {
@@ -1635,12 +1665,12 @@
           "uniques": 1
         },
         "clones_all_time": {
-          "count": 405,
-          "uniques": 330
+          "count": 414,
+          "uniques": 336
         },
         "clones_14d": {
-          "count": 30,
-          "uniques": 26
+          "count": 38,
+          "uniques": 31
         },
         "first_archived_date": "2026-07-05",
         "latest_popular_paths": [
@@ -1706,8 +1736,8 @@
       "license": "MIT",
       "created_at": "2026-07-20T02:42:54Z",
       "updated_at": "2026-11-12T04:55:49Z",
-      "pushed_at": "2026-12-14T10:52:18Z",
-      "size_kb": 1012,
+      "pushed_at": "2026-12-15T16:53:48Z",
+      "size_kb": 1019,
       "stars": 0,
       "forks": 0,
       "watchers": 0,
@@ -1752,11 +1782,11 @@
         0,
         0,
         0,
-        9,
+        10,
+        7,
         7,
         7,
         8,
-        7,
         7,
         6,
         7,
@@ -1793,12 +1823,12 @@
           "uniques": 0
         },
         "clones_all_time": {
-          "count": 1394,
-          "uniques": 904
+          "count": 1423,
+          "uniques": 922
         },
         "clones_14d": {
-          "count": 96,
-          "uniques": 67
+          "count": 122,
+          "uniques": 82
         },
         "first_archived_date": "2026-07-07",
         "latest_popular_paths": [],
@@ -1866,8 +1896,8 @@
         0,
         0,
         0,
-        1,
-        1,
+        2,
+        0,
         0,
         0,
         0,
@@ -2017,8 +2047,8 @@
         0,
         0,
         0,
-        0,
-        77,
+        3,
+        74,
         0,
         0,
         0,
@@ -2114,13 +2144,13 @@
         0,
         0,
         0,
+        3,
+        0,
         1,
+        0,
+        0,
         2,
         1,
-        0,
-        0,
-        0,
-        3,
         0,
         0,
         0,
@@ -2163,12 +2193,12 @@
           "uniques": 0
         },
         "clones_all_time": {
-          "count": 41,
-          "uniques": 39
+          "count": 42,
+          "uniques": 40
         },
         "clones_14d": {
-          "count": 2,
-          "uniques": 2
+          "count": 3,
+          "uniques": 3
         },
         "first_archived_date": "2026-07-05",
         "latest_popular_paths": [],
@@ -2284,12 +2314,12 @@
           "uniques": 0
         },
         "clones_all_time": {
-          "count": 31,
-          "uniques": 28
+          "count": 32,
+          "uniques": 29
         },
         "clones_14d": {
-          "count": 4,
-          "uniques": 4
+          "count": 5,
+          "uniques": 5
         },
         "first_archived_date": "2026-07-05",
         "latest_popular_paths": [],
@@ -2381,8 +2411,8 @@
         0,
         0,
         0,
-        0,
         4,
+        0,
         0,
         0
       ],
@@ -2408,8 +2438,8 @@
           "uniques": 65
         },
         "clones_14d": {
-          "count": 6,
-          "uniques": 6
+          "count": 4,
+          "uniques": 4
         },
         "first_archived_date": "2026-11-11",
         "latest_popular_paths": [],
@@ -2528,8 +2558,8 @@
           "uniques": 57
         },
         "clones_14d": {
-          "count": 3,
-          "uniques": 3
+          "count": 2,
+          "uniques": 2
         },
         "first_archived_date": "2026-08-01",
         "latest_popular_paths": [],
@@ -2642,16 +2672,16 @@
           "uniques": 8
         },
         "views_14d": {
-          "count": 1,
-          "uniques": 1
+          "count": 0,
+          "uniques": 0
         },
         "clones_all_time": {
-          "count": 50,
-          "uniques": 49
+          "count": 51,
+          "uniques": 50
         },
         "clones_14d": {
-          "count": 4,
-          "uniques": 4
+          "count": 5,
+          "uniques": 5
         },
         "first_archived_date": "2026-07-05",
         "latest_popular_paths": [
@@ -2775,12 +2805,12 @@
           "uniques": 0
         },
         "clones_all_time": {
-          "count": 74,
-          "uniques": 67
+          "count": 75,
+          "uniques": 68
         },
         "clones_14d": {
-          "count": 3,
-          "uniques": 3
+          "count": 4,
+          "uniques": 4
         },
         "first_archived_date": "2026-07-05",
         "latest_popular_paths": [],
@@ -2846,13 +2876,13 @@
         0,
         0,
         0,
-        17,
-        4,
+        20,
         3,
-        0,
+        1,
         3,
         0,
         2,
+        0,
         1,
         0,
         0,
@@ -2870,8 +2900,8 @@
         0,
         0,
         0,
-        9,
-        1,
+        10,
+        0,
         0,
         0,
         0,
@@ -2895,12 +2925,12 @@
           "uniques": 0
         },
         "clones_all_time": {
-          "count": 230,
-          "uniques": 171
+          "count": 232,
+          "uniques": 173
         },
         "clones_14d": {
-          "count": 5,
-          "uniques": 5
+          "count": 6,
+          "uniques": 6
         },
         "first_archived_date": "2026-07-05",
         "latest_popular_paths": [],
@@ -2971,8 +3001,8 @@
         0,
         0,
         0,
-        0,
-        3,
+        2,
+        1,
         0,
         0,
         0,
@@ -3015,12 +3045,12 @@
           "uniques": 0
         },
         "clones_all_time": {
-          "count": 61,
-          "uniques": 58
+          "count": 62,
+          "uniques": 59
         },
         "clones_14d": {
-          "count": 2,
-          "uniques": 2
+          "count": 3,
+          "uniques": 3
         },
         "first_archived_date": "2026-07-05",
         "latest_popular_paths": [],
@@ -3091,8 +3121,8 @@
         0,
         0,
         0,
-        0,
-        11,
+        8,
+        3,
         0,
         0,
         0,
@@ -3135,12 +3165,12 @@
           "uniques": 0
         },
         "clones_all_time": {
-          "count": 81,
-          "uniques": 68
+          "count": 82,
+          "uniques": 69
         },
         "clones_14d": {
-          "count": 6,
-          "uniques": 5
+          "count": 7,
+          "uniques": 6
         },
         "first_archived_date": "2026-07-05",
         "latest_popular_paths": [],
@@ -3376,12 +3406,12 @@
           "uniques": 3
         },
         "clones_all_time": {
-          "count": 41,
-          "uniques": 38
+          "count": 42,
+          "uniques": 39
         },
         "clones_14d": {
-          "count": 7,
-          "uniques": 7
+          "count": 8,
+          "uniques": 8
         },
         "first_archived_date": "2026-07-05",
         "latest_popular_paths": [
@@ -3460,8 +3490,8 @@
         0,
         0,
         0,
-        0,
         3,
+        0,
         0,
         0,
         0,
@@ -3509,12 +3539,12 @@
           "uniques": 0
         },
         "clones_all_time": {
-          "count": 25,
-          "uniques": 25
+          "count": 26,
+          "uniques": 26
         },
         "clones_14d": {
-          "count": 1,
-          "uniques": 1
+          "count": 2,
+          "uniques": 2
         },
         "first_archived_date": "2026-07-05",
         "latest_popular_paths": [],
@@ -3629,12 +3659,12 @@
           "uniques": 0
         },
         "clones_all_time": {
-          "count": 47,
-          "uniques": 46
+          "count": 48,
+          "uniques": 47
         },
         "clones_14d": {
-          "count": 3,
-          "uniques": 3
+          "count": 4,
+          "uniques": 4
         },
         "first_archived_date": "2026-07-05",
         "latest_popular_paths": [],
@@ -3749,12 +3779,12 @@
           "uniques": 0
         },
         "clones_all_time": {
-          "count": 31,
-          "uniques": 31
+          "count": 32,
+          "uniques": 32
         },
         "clones_14d": {
-          "count": 1,
-          "uniques": 1
+          "count": 2,
+          "uniques": 2
         },
         "first_archived_date": "2026-07-05",
         "latest_popular_paths": [],
@@ -3820,11 +3850,11 @@
         0,
         0,
         0,
-        4,
-        2,
+        6,
         0,
         0,
         1,
+        0,
         0,
         0,
         0,
@@ -3869,12 +3899,12 @@
           "uniques": 0
         },
         "clones_all_time": {
-          "count": 46,
-          "uniques": 45
+          "count": 47,
+          "uniques": 46
         },
         "clones_14d": {
-          "count": 3,
-          "uniques": 3
+          "count": 4,
+          "uniques": 4
         },
         "first_archived_date": "2026-07-05",
         "latest_popular_paths": [],
@@ -4229,12 +4259,12 @@
           "uniques": 0
         },
         "clones_all_time": {
-          "count": 51,
-          "uniques": 45
+          "count": 53,
+          "uniques": 47
         },
         "clones_14d": {
-          "count": 3,
-          "uniques": 3
+          "count": 5,
+          "uniques": 5
         },
         "first_archived_date": "2026-07-05",
         "latest_popular_paths": [],
@@ -4353,8 +4383,8 @@
           "uniques": 112
         },
         "clones_14d": {
-          "count": 8,
-          "uniques": 8
+          "count": 6,
+          "uniques": 6
         },
         "first_archived_date": "2026-10-29",
         "latest_popular_paths": [
@@ -4486,8 +4516,8 @@
           "uniques": 64
         },
         "clones_14d": {
-          "count": 7,
-          "uniques": 7
+          "count": 5,
+          "uniques": 5
         },
         "first_archived_date": "2026-10-30",
         "latest_popular_paths": [],
