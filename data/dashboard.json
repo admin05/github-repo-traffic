@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
   "owner": "admin05",
-  "generated_at": "2026-12-20T01:59:32Z",
+  "generated_at": "2026-12-21T02:19:36Z",
   "repository_count": 37,
   "repositories": [
     {
@@ -590,12 +590,12 @@
           "uniques": 0
         },
         "clones_all_time": {
-          "count": 96,
-          "uniques": 53
+          "count": 99,
+          "uniques": 56
         },
         "clones_14d": {
-          "count": 96,
-          "uniques": 53
+          "count": 99,
+          "uniques": 56
         },
         "first_archived_date": "2026-12-04",
         "latest_popular_paths": [],
@@ -686,8 +686,8 @@
         0,
         0,
         0,
-        33,
-        59,
+        43,
+        49,
         3,
         0,
         0,
@@ -714,12 +714,12 @@
           "uniques": 3
         },
         "clones_all_time": {
-          "count": 59,
-          "uniques": 38
+          "count": 60,
+          "uniques": 39
         },
         "clones_14d": {
-          "count": 59,
-          "uniques": 38
+          "count": 60,
+          "uniques": 39
         },
         "first_archived_date": "2026-11-25",
         "latest_popular_paths": [
@@ -861,8 +861,8 @@
         0,
         0,
         0,
-        10,
-        9,
+        11,
+        8,
         0,
         0,
         0,
@@ -870,8 +870,8 @@
         0,
         0,
         0,
-        3,
-        30,
+        11,
+        22,
         0,
         0,
         0,
@@ -978,10 +978,10 @@
         0,
         0,
         0,
-        14,
-        6,
-        0,
-        7,
+        15,
+        5,
+        4,
+        3,
         6,
         1,
         0,
@@ -991,8 +991,8 @@
         5,
         8,
         6,
-        8,
-        9,
+        15,
+        2,
         1,
         12,
         0,
@@ -1031,8 +1031,8 @@
           "uniques": 177
         },
         "clones_14d": {
-          "count": 7,
-          "uniques": 5
+          "count": 6,
+          "uniques": 4
         },
         "first_archived_date": "2026-07-05",
         "latest_popular_paths": [],
@@ -1250,8 +1250,8 @@
         0,
         0,
         0,
-        0,
-        25,
+        13,
+        12,
         4,
         3,
         0,
@@ -1523,8 +1523,8 @@
           "uniques": 48
         },
         "clones_14d": {
-          "count": 5,
-          "uniques": 5
+          "count": 4,
+          "uniques": 4
         },
         "first_archived_date": "2026-07-05",
         "latest_popular_paths": [
@@ -1662,8 +1662,8 @@
           "uniques": 52
         },
         "clones_14d": {
-          "count": 4,
-          "uniques": 4
+          "count": 3,
+          "uniques": 3
         },
         "first_archived_date": "2026-07-05",
         "latest_popular_paths": [],
@@ -1746,14 +1746,14 @@
         0,
         1,
         0,
+        1,
+        0,
         0,
         1,
         0,
         1,
-        0,
-        1,
-        1,
-        3,
+        2,
+        2,
         0,
         0,
         1,
@@ -1770,16 +1770,16 @@
       },
       "traffic": {
         "views_all_time": {
-          "count": 9,
-          "uniques": 5
+          "count": 15,
+          "uniques": 6
         },
         "views_14d": {
-          "count": 0,
-          "uniques": 0
+          "count": 6,
+          "uniques": 1
         },
         "clones_all_time": {
-          "count": 423,
-          "uniques": 343
+          "count": 425,
+          "uniques": 345
         },
         "clones_14d": {
           "count": 30,
@@ -1787,6 +1787,18 @@
         },
         "first_archived_date": "2026-07-05",
         "latest_popular_paths": [
+          {
+            "path": "/admin05/gaokaomath-archive/tree/main/普通高考",
+            "title": "/tree/main/普通高考",
+            "count": 2,
+            "uniques": 2
+          },
+          {
+            "path": "/admin05/gaokaomath-archive",
+            "title": "Overview",
+            "count": 1,
+            "uniques": 1
+          },
           {
             "path": "/admin05/gaokaomath-archive/blob/main/普通高考/1977/初试/1977黑龙江初试.pdf",
             "title": "/blob/main/普通高考/1977/初试/1977黑龙江初试.pdf",
@@ -1800,8 +1812,14 @@
             "uniques": 1
           },
           {
-            "path": "/admin05/gaokaomath-archive/tree/main/普通高考",
-            "title": "/tree/main/普通高考",
+            "path": "/admin05/gaokaomath-archive/blob/main/普通高考/2026/高考试题分析 2027版 全国1卷 p4-p61.pdf",
+            "title": "/blob/main/普通高考/2026/高考试题分析 2027版 全国1卷 p4-p61.pdf",
+            "count": 1,
+            "uniques": 1
+          },
+          {
+            "path": "/admin05/gaokaomath-archive/tree/main/普通高考/1952",
+            "title": "/tree/main/普通高考/1952",
             "count": 1,
             "uniques": 1
           },
@@ -1816,11 +1834,28 @@
             "title": "/tree/main/普通高考/1978",
             "count": 1,
             "uniques": 1
+          },
+          {
+            "path": "/admin05/gaokaomath-archive/tree/main/普通高考/2025",
+            "title": "/tree/main/普通高考/2025",
+            "count": 1,
+            "uniques": 1
+          },
+          {
+            "path": "/admin05/gaokaomath-archive/tree/main/普通高考/2026",
+            "title": "/tree/main/普通高考/2026",
+            "count": 1,
+            "uniques": 1
           }
         ],
         "latest_popular_referrers": [
           {
             "referrer": "Bing",
+            "count": 1,
+            "uniques": 1
+          },
+          {
+            "referrer": "github.com",
             "count": 1,
             "uniques": 1
           }
@@ -1849,8 +1884,8 @@
       "license": "MIT",
       "created_at": "2026-07-20T02:42:54Z",
       "updated_at": "2026-11-12T04:55:49Z",
-      "pushed_at": "2026-12-19T02:21:08Z",
-      "size_kb": 1172,
+      "pushed_at": "2026-12-20T02:01:22Z",
+      "size_kb": 1180,
       "stars": 0,
       "forks": 0,
       "watchers": 0,
@@ -1895,7 +1930,7 @@
         0,
         0,
         0,
-        14,
+        15,
         7,
         8,
         7,
@@ -1936,12 +1971,12 @@
           "uniques": 0
         },
         "clones_all_time": {
-          "count": 1437,
-          "uniques": 932
+          "count": 1454,
+          "uniques": 943
         },
         "clones_14d": {
-          "count": 100,
-          "uniques": 67
+          "count": 102,
+          "uniques": 69
         },
         "first_archived_date": "2026-07-07",
         "latest_popular_paths": [],
@@ -2046,12 +2081,12 @@
       },
       "traffic": {
         "views_all_time": {
-          "count": 54,
-          "uniques": 33
+          "count": 55,
+          "uniques": 34
         },
         "views_14d": {
-          "count": 2,
-          "uniques": 2
+          "count": 3,
+          "uniques": 3
         },
         "clones_all_time": {
           "count": 44,
@@ -2066,8 +2101,8 @@
           {
             "path": "/admin05/Herobrine-Mirror-Monster-Release",
             "title": "Overview",
-            "count": 4,
-            "uniques": 4
+            "count": 5,
+            "uniques": 5
           }
         ],
         "latest_popular_referrers": []
@@ -2160,8 +2195,8 @@
         0,
         0,
         0,
-        47,
-        30,
+        66,
+        11,
         0,
         0,
         0,
@@ -2310,8 +2345,8 @@
           "uniques": 40
         },
         "clones_14d": {
-          "count": 2,
-          "uniques": 2
+          "count": 1,
+          "uniques": 1
         },
         "first_archived_date": "2026-07-05",
         "latest_popular_paths": [],
@@ -2547,8 +2582,8 @@
           "uniques": 0
         },
         "clones_all_time": {
-          "count": 111,
-          "uniques": 68
+          "count": 112,
+          "uniques": 69
         },
         "clones_14d": {
           "count": 5,
@@ -2628,9 +2663,9 @@
         0,
         0,
         0,
-        0,
-        11,
         1,
+        11,
+        0,
         0,
         0,
         0,
@@ -2867,8 +2902,8 @@
         0,
         0,
         0,
-        0,
         2,
+        0,
         0,
         0,
         0,
@@ -2915,8 +2950,8 @@
           "uniques": 68
         },
         "clones_14d": {
-          "count": 4,
-          "uniques": 4
+          "count": 3,
+          "uniques": 3
         },
         "first_archived_date": "2026-07-05",
         "latest_popular_paths": [],
@@ -3035,8 +3070,8 @@
           "uniques": 173
         },
         "clones_14d": {
-          "count": 4,
-          "uniques": 4
+          "count": 3,
+          "uniques": 3
         },
         "first_archived_date": "2026-07-05",
         "latest_popular_paths": [],
@@ -3275,8 +3310,8 @@
           "uniques": 71
         },
         "clones_14d": {
-          "count": 7,
-          "uniques": 6
+          "count": 4,
+          "uniques": 4
         },
         "first_archived_date": "2026-07-05",
         "latest_popular_paths": [],
@@ -3391,12 +3426,12 @@
           "uniques": 0
         },
         "clones_all_time": {
-          "count": 91,
-          "uniques": 66
+          "count": 92,
+          "uniques": 67
         },
         "clones_14d": {
-          "count": 3,
-          "uniques": 3
+          "count": 4,
+          "uniques": 4
         },
         "first_archived_date": "2026-10-13",
         "latest_popular_paths": [],
@@ -3508,8 +3543,8 @@
           "uniques": 5
         },
         "views_14d": {
-          "count": 1,
-          "uniques": 1
+          "count": 0,
+          "uniques": 0
         },
         "clones_all_time": {
           "count": 42,
@@ -3643,8 +3678,8 @@
           "uniques": 27
         },
         "clones_14d": {
-          "count": 3,
-          "uniques": 3
+          "count": 2,
+          "uniques": 2
         },
         "first_archived_date": "2026-07-05",
         "latest_popular_paths": [],
@@ -3913,8 +3948,8 @@
       "license": null,
       "created_at": "2026-05-23T00:39:39Z",
       "updated_at": "2026-06-16T01:48:16Z",
-      "pushed_at": "2026-06-16T01:48:12Z",
-      "size_kb": 21,
+      "pushed_at": "2026-12-21T01:20:03Z",
+      "size_kb": 28,
       "stars": 0,
       "forks": 0,
       "watchers": 0,
@@ -3925,7 +3960,7 @@
       "has_pages": false,
       "has_discussions": false,
       "languages": {
-        "JavaScript": 19545
+        "JavaScript": 19736
       },
       "participation_52_weeks": [
         0,
@@ -4003,8 +4038,8 @@
           "uniques": 46
         },
         "clones_14d": {
-          "count": 3,
-          "uniques": 3
+          "count": 1,
+          "uniques": 1
         },
         "first_archived_date": "2026-07-05",
         "latest_popular_paths": [],
@@ -4123,8 +4158,8 @@
           "uniques": 27
         },
         "clones_14d": {
-          "count": 3,
-          "uniques": 3
+          "count": 2,
+          "uniques": 2
         },
         "first_archived_date": "2026-07-05",
         "latest_popular_paths": [],
@@ -4310,8 +4345,8 @@
         0,
         0,
         0,
-        0,
         2,
+        0,
         19,
         15,
         0,
@@ -4363,8 +4398,8 @@
           "uniques": 47
         },
         "clones_14d": {
-          "count": 3,
-          "uniques": 3
+          "count": 2,
+          "uniques": 2
         },
         "first_archived_date": "2026-07-05",
         "latest_popular_paths": [],
