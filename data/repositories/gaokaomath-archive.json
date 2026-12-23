@@ -33,7 +33,7 @@
     "has_pages": false,
     "has_discussions": false
   },
-  "collected_at": "2026-12-22T03:58:19Z",
+  "collected_at": "2026-12-23T03:23:14Z",
   "metadata_history": [
     {
       "date": "2026-07-20",
@@ -1266,6 +1266,14 @@
       "watchers": 0,
       "open_issues_and_pulls": 0,
       "size_kb": 585931
+    },
+    {
+      "date": "2026-12-23",
+      "stars": 0,
+      "forks": 0,
+      "watchers": 0,
+      "open_issues_and_pulls": 0,
+      "size_kb": 585931
     }
   ],
   "languages": {
@@ -1335,19 +1343,19 @@
       0,
       0,
       3,
-      1,
-      4,
-      4,
-      1,
+      2,
+      3,
       4,
       2,
+      4,
+      1,
+      1,
+      0,
       0,
       1,
       0,
       1,
       0,
-      0,
-      1,
       0,
       1,
       2,
@@ -1355,8 +1363,8 @@
       0,
       0,
       1,
-      0,
-      1
+      1,
+      0
     ],
     "owner": [
       0,
@@ -2259,6 +2267,11 @@
         "timestamp": "2026-12-20T00:00:00Z",
         "count": 0,
         "uniques": 0
+      },
+      {
+        "timestamp": "2026-12-21T00:00:00Z",
+        "count": 0,
+        "uniques": 0
       }
     ],
     "clones": [
@@ -3106,6 +3119,11 @@
         "timestamp": "2026-12-20T00:00:00Z",
         "count": 3,
         "uniques": 2
+      },
+      {
+        "timestamp": "2026-12-21T00:00:00Z",
+        "count": 0,
+        "uniques": 0
       }
     ],
     "popular_paths": [
@@ -4743,6 +4761,48 @@
             "uniques": 1
           }
         ]
+      },
+      {
+        "date": "2026-12-23",
+        "captured_at": "2026-12-23T03:23:14Z",
+        "items": [
+          {
+            "path": "/admin05/gaokaomath-archive",
+            "title": "Overview",
+            "count": 1,
+            "uniques": 1
+          },
+          {
+            "path": "/admin05/gaokaomath-archive/blob/main/普通高考/2026/高考试题分析 2027版 全国1卷 p4-p61.pdf",
+            "title": "/blob/main/普通高考/2026/高考试题分析 2027版 全国1卷 p4-p61.pdf",
+            "count": 1,
+            "uniques": 1
+          },
+          {
+            "path": "/admin05/gaokaomath-archive/tree/main/普通高考",
+            "title": "/tree/main/普通高考",
+            "count": 1,
+            "uniques": 1
+          },
+          {
+            "path": "/admin05/gaokaomath-archive/tree/main/普通高考/1952",
+            "title": "/tree/main/普通高考/1952",
+            "count": 1,
+            "uniques": 1
+          },
+          {
+            "path": "/admin05/gaokaomath-archive/tree/main/普通高考/2025",
+            "title": "/tree/main/普通高考/2025",
+            "count": 1,
+            "uniques": 1
+          },
+          {
+            "path": "/admin05/gaokaomath-archive/tree/main/普通高考/2026",
+            "title": "/tree/main/普通高考/2026",
+            "count": 1,
+            "uniques": 1
+          }
+        ]
       }
     ],
     "popular_referrers": [
@@ -5913,6 +5973,17 @@
       {
         "date": "2026-12-22",
         "captured_at": "2026-12-22T03:58:19Z",
+        "items": [
+          {
+            "referrer": "github.com",
+            "count": 1,
+            "uniques": 1
+          }
+        ]
+      },
+      {
+        "date": "2026-12-23",
+        "captured_at": "2026-12-23T03:23:14Z",
         "items": [
           {
             "referrer": "github.com",
