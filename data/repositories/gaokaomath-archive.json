@@ -33,7 +33,7 @@
     "has_pages": false,
     "has_discussions": false
   },
-  "collected_at": "2026-12-24T03:27:13Z",
+  "collected_at": "2026-12-25T03:13:04Z",
   "metadata_history": [
     {
       "date": "2026-07-20",
@@ -1282,6 +1282,14 @@
       "watchers": 0,
       "open_issues_and_pulls": 0,
       "size_kb": 585931
+    },
+    {
+      "date": "2026-12-25",
+      "stars": 0,
+      "forks": 0,
+      "watchers": 0,
+      "open_issues_and_pulls": 0,
+      "size_kb": 585931
     }
   ],
   "languages": {
@@ -1351,8 +1359,8 @@
       0,
       3,
       1,
-      2,
-      2,
+      3,
+      1,
       4,
       3,
       4,
@@ -1369,8 +1377,8 @@
       2,
       2,
       0,
-      0,
       1,
+      0,
       1,
       0
     ],
@@ -4863,6 +4871,48 @@
             "uniques": 1
           }
         ]
+      },
+      {
+        "date": "2026-12-25",
+        "captured_at": "2026-12-25T03:13:04Z",
+        "items": [
+          {
+            "path": "/admin05/gaokaomath-archive",
+            "title": "Overview",
+            "count": 1,
+            "uniques": 1
+          },
+          {
+            "path": "/admin05/gaokaomath-archive/blob/main/普通高考/2026/高考试题分析 2027版 全国1卷 p4-p61.pdf",
+            "title": "/blob/main/普通高考/2026/高考试题分析 2027版 全国1卷 p4-p61.pdf",
+            "count": 1,
+            "uniques": 1
+          },
+          {
+            "path": "/admin05/gaokaomath-archive/tree/main/普通高考",
+            "title": "/tree/main/普通高考",
+            "count": 1,
+            "uniques": 1
+          },
+          {
+            "path": "/admin05/gaokaomath-archive/tree/main/普通高考/1952",
+            "title": "/tree/main/普通高考/1952",
+            "count": 1,
+            "uniques": 1
+          },
+          {
+            "path": "/admin05/gaokaomath-archive/tree/main/普通高考/2025",
+            "title": "/tree/main/普通高考/2025",
+            "count": 1,
+            "uniques": 1
+          },
+          {
+            "path": "/admin05/gaokaomath-archive/tree/main/普通高考/2026",
+            "title": "/tree/main/普通高考/2026",
+            "count": 1,
+            "uniques": 1
+          }
+        ]
       }
     ],
     "popular_referrers": [
@@ -6055,6 +6105,17 @@
       {
         "date": "2026-12-24",
         "captured_at": "2026-12-24T03:27:13Z",
+        "items": [
+          {
+            "referrer": "github.com",
+            "count": 1,
+            "uniques": 1
+          }
+        ]
+      },
+      {
+        "date": "2026-12-25",
+        "captured_at": "2026-12-25T03:13:04Z",
         "items": [
           {
             "referrer": "github.com",
