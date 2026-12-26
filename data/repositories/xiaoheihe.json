@@ -33,7 +33,7 @@
     "has_pages": false,
     "has_discussions": false
   },
-  "collected_at": "2026-12-25T03:13:04Z",
+  "collected_at": "2026-12-26T03:07:35Z",
   "metadata_history": [
     {
       "date": "2026-11-11",
@@ -389,6 +389,14 @@
     },
     {
       "date": "2026-12-25",
+      "stars": 0,
+      "forks": 0,
+      "watchers": 0,
+      "open_issues_and_pulls": 0,
+      "size_kb": 17
+    },
+    {
+      "date": "2026-12-26",
       "stars": 0,
       "forks": 0,
       "watchers": 0,
@@ -810,6 +818,16 @@
         "timestamp": "2026-12-22T00:00:00Z",
         "count": 0,
         "uniques": 0
+      },
+      {
+        "timestamp": "2026-12-23T00:00:00Z",
+        "count": 0,
+        "uniques": 0
+      },
+      {
+        "timestamp": "2026-12-24T00:00:00Z",
+        "count": 0,
+        "uniques": 0
       }
     ],
     "clones": [
@@ -1085,6 +1103,16 @@
       },
       {
         "timestamp": "2026-12-22T00:00:00Z",
+        "count": 0,
+        "uniques": 0
+      },
+      {
+        "timestamp": "2026-12-23T00:00:00Z",
+        "count": 0,
+        "uniques": 0
+      },
+      {
+        "timestamp": "2026-12-24T00:00:00Z",
         "count": 0,
         "uniques": 0
       }
@@ -1496,6 +1524,18 @@
             "uniques": 1
           }
         ]
+      },
+      {
+        "date": "2026-12-26",
+        "captured_at": "2026-12-26T03:07:35Z",
+        "items": [
+          {
+            "path": "/admin05/xiaoheihe",
+            "title": "Overview",
+            "count": 1,
+            "uniques": 1
+          }
+        ]
       }
     ],
     "popular_referrers": [
@@ -1872,6 +1912,17 @@
       {
         "date": "2026-12-25",
         "captured_at": "2026-12-25T03:13:04Z",
+        "items": [
+          {
+            "referrer": "github.com",
+            "count": 1,
+            "uniques": 1
+          }
+        ]
+      },
+      {
+        "date": "2026-12-26",
+        "captured_at": "2026-12-26T03:07:35Z",
         "items": [
           {
             "referrer": "github.com",

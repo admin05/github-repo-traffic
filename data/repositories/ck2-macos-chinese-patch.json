@@ -33,7 +33,7 @@
     "has_pages": false,
     "has_discussions": false
   },
-  "collected_at": "2026-12-25T03:13:04Z",
+  "collected_at": "2026-12-26T03:07:35Z",
   "metadata_history": [
     {
       "date": "2026-12-08",
@@ -178,6 +178,14 @@
       "watchers": 0,
       "open_issues_and_pulls": 0,
       "size_kb": 264604
+    },
+    {
+      "date": "2026-12-26",
+      "stars": 1,
+      "forks": 0,
+      "watchers": 0,
+      "open_issues_and_pulls": 0,
+      "size_kb": 264604
     }
   ],
   "languages": {
@@ -256,14 +264,14 @@
       0,
       0,
       0,
+      14,
+      78,
+      3,
       0,
-      85,
+      0,
+      0,
+      23,
       10,
-      0,
-      0,
-      0,
-      8,
-      25,
       1,
       0
     ],
@@ -463,6 +471,16 @@
         "timestamp": "2026-12-22T00:00:00Z",
         "count": 0,
         "uniques": 0
+      },
+      {
+        "timestamp": "2026-12-23T00:00:00Z",
+        "count": 0,
+        "uniques": 0
+      },
+      {
+        "timestamp": "2026-12-24T00:00:00Z",
+        "count": 0,
+        "uniques": 0
       }
     ],
     "clones": [
@@ -605,6 +623,16 @@
         "timestamp": "2026-12-22T00:00:00Z",
         "count": 0,
         "uniques": 0
+      },
+      {
+        "timestamp": "2026-12-23T00:00:00Z",
+        "count": 0,
+        "uniques": 0
+      },
+      {
+        "timestamp": "2026-12-24T00:00:00Z",
+        "count": 1,
+        "uniques": 1
       }
     ],
     "popular_paths": [
@@ -1481,6 +1509,66 @@
             "uniques": 1
           }
         ]
+      },
+      {
+        "date": "2026-12-26",
+        "captured_at": "2026-12-26T03:07:35Z",
+        "items": [
+          {
+            "path": "/admin05/ck2-macos-chinese-patch/blob/main/native/prebuilt/standalone/ck2_chinese_ui_standalone.mod",
+            "title": "/blob/main/native/prebuilt/standalone/ck2_chinese_ui_standalone.mod",
+            "count": 3,
+            "uniques": 1
+          },
+          {
+            "path": "/admin05/ck2-macos-chinese-patch/blob/main/native/prebuilt/standalone/ck2_chinese_ui_standalone.zip",
+            "title": "/blob/main/native/prebuilt/standalone/ck2_chinese_ui_standalone.zip",
+            "count": 3,
+            "uniques": 1
+          },
+          {
+            "path": "/admin05/ck2-macos-chinese-patch/tree/main/native/prebuilt/standalone",
+            "title": "/tree/main/native/prebuilt/standalone",
+            "count": 3,
+            "uniques": 1
+          },
+          {
+            "path": "/admin05/ck2-macos-chinese-patch",
+            "title": "Overview",
+            "count": 2,
+            "uniques": 1
+          },
+          {
+            "path": "/admin05/ck2-macos-chinese-patch/blob/main/docs/standalone-mod.md",
+            "title": "/blob/main/docs/standalone-mod.md",
+            "count": 2,
+            "uniques": 1
+          },
+          {
+            "path": "/admin05/ck2-macos-chinese-patch/blob/main/README.md",
+            "title": "/blob/main/README.md",
+            "count": 1,
+            "uniques": 1
+          },
+          {
+            "path": "/admin05/ck2-macos-chinese-patch/releases/tag/runtime-v1.0.0",
+            "title": "/releases/tag/runtime-v1.0.0",
+            "count": 1,
+            "uniques": 1
+          },
+          {
+            "path": "/admin05/ck2-macos-chinese-patch/tree/main/native",
+            "title": "/tree/main/native",
+            "count": 1,
+            "uniques": 1
+          },
+          {
+            "path": "/admin05/ck2-macos-chinese-patch/tree/main/native/prebuilt",
+            "title": "/tree/main/native/prebuilt",
+            "count": 1,
+            "uniques": 1
+          }
+        ]
       }
     ],
     "popular_referrers": [
@@ -1656,6 +1744,11 @@
       {
         "date": "2026-12-25",
         "captured_at": "2026-12-25T03:13:04Z",
+        "items": []
+      },
+      {
+        "date": "2026-12-26",
+        "captured_at": "2026-12-26T03:07:35Z",
         "items": []
       }
     ]
