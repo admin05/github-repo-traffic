@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
   "owner": "admin05",
-  "generated_at": "2026-12-26T03:07:35Z",
+  "generated_at": "2026-12-27T02:40:19Z",
   "repository_count": 37,
   "repositories": [
     {
@@ -184,8 +184,8 @@
         0,
         0,
         0,
-        26,
-        6,
+        32,
+        0,
         0,
         0,
         0,
@@ -470,12 +470,12 @@
           "uniques": 3
         },
         "clones_all_time": {
-          "count": 38,
-          "uniques": 35
+          "count": 39,
+          "uniques": 36
         },
         "clones_14d": {
-          "count": 3,
-          "uniques": 3
+          "count": 4,
+          "uniques": 4
         },
         "first_archived_date": "2026-07-05",
         "latest_popular_paths": [
@@ -597,12 +597,12 @@
           "uniques": 0
         },
         "clones_all_time": {
-          "count": 101,
-          "uniques": 58
+          "count": 103,
+          "uniques": 60
         },
         "clones_14d": {
-          "count": 101,
-          "uniques": 58
+          "count": 103,
+          "uniques": 60
         },
         "first_archived_date": "2026-12-04",
         "latest_popular_paths": [],
@@ -692,8 +692,8 @@
         0,
         0,
         0,
-        14,
-        78,
+        33,
+        59,
         3,
         0,
         0,
@@ -865,8 +865,8 @@
         0,
         0,
         3,
-        20,
-        10,
+        30,
+        0,
         0,
         0,
         0,
@@ -900,8 +900,8 @@
           "uniques": 0
         },
         "clones_all_time": {
-          "count": 346,
-          "uniques": 248
+          "count": 347,
+          "uniques": 249
         },
         "clones_14d": {
           "count": 8,
@@ -972,8 +972,8 @@
         0,
         0,
         0,
-        1,
-        19,
+        14,
+        6,
         0,
         7,
         6,
@@ -987,8 +987,8 @@
         6,
         8,
         9,
-        0,
-        13,
+        1,
+        12,
         0,
         0,
         0,
@@ -1022,12 +1022,12 @@
           "uniques": 0
         },
         "clones_all_time": {
-          "count": 267,
-          "uniques": 180
+          "count": 268,
+          "uniques": 181
         },
         "clones_14d": {
-          "count": 7,
-          "uniques": 6
+          "count": 8,
+          "uniques": 7
         },
         "first_archived_date": "2026-07-05",
         "latest_popular_paths": [],
@@ -1274,12 +1274,12 @@
           "uniques": 0
         },
         "clones_all_time": {
-          "count": 67,
-          "uniques": 42
+          "count": 68,
+          "uniques": 43
         },
         "clones_14d": {
-          "count": 0,
-          "uniques": 0
+          "count": 1,
+          "uniques": 1
         },
         "first_archived_date": "2026-10-15",
         "latest_popular_paths": [],
@@ -1514,12 +1514,12 @@
           "uniques": 5
         },
         "clones_all_time": {
-          "count": 53,
-          "uniques": 49
+          "count": 55,
+          "uniques": 50
         },
         "clones_14d": {
-          "count": 3,
-          "uniques": 3
+          "count": 5,
+          "uniques": 4
         },
         "first_archived_date": "2026-07-05",
         "latest_popular_paths": [
@@ -1653,12 +1653,12 @@
           "uniques": 0
         },
         "clones_all_time": {
-          "count": 55,
-          "uniques": 53
+          "count": 56,
+          "uniques": 54
         },
         "clones_14d": {
-          "count": 4,
-          "uniques": 4
+          "count": 5,
+          "uniques": 5
         },
         "first_archived_date": "2026-07-05",
         "latest_popular_paths": [],
@@ -1733,8 +1733,8 @@
         3,
         1,
         4,
-        2,
-        2,
+        3,
+        1,
         4,
         3,
         0,
@@ -1745,10 +1745,10 @@
         0,
         1,
         0,
-        0,
+        1,
         1,
         3,
-        1,
+        0,
         0,
         1,
         0,
@@ -1773,12 +1773,12 @@
           "uniques": 1
         },
         "clones_all_time": {
-          "count": 435,
-          "uniques": 353
+          "count": 436,
+          "uniques": 354
         },
         "clones_14d": {
-          "count": 33,
-          "uniques": 25
+          "count": 31,
+          "uniques": 24
         },
         "first_archived_date": "2026-07-05",
         "latest_popular_paths": [
@@ -1850,8 +1850,8 @@
       "license": "MIT",
       "created_at": "2026-07-20T02:42:54Z",
       "updated_at": "2026-11-12T04:55:49Z",
-      "pushed_at": "2026-12-25T03:14:45Z",
-      "size_kb": 1220,
+      "pushed_at": "2026-12-26T03:09:01Z",
+      "size_kb": 1228,
       "stars": 0,
       "forks": 0,
       "watchers": 0,
@@ -1895,7 +1895,7 @@
         0,
         0,
         0,
-        13,
+        14,
         7,
         8,
         7,
@@ -1937,12 +1937,12 @@
           "uniques": 0
         },
         "clones_all_time": {
-          "count": 1496,
-          "uniques": 971
+          "count": 1503,
+          "uniques": 976
         },
         "clones_14d": {
-          "count": 117,
-          "uniques": 77
+          "count": 109,
+          "uniques": 72
         },
         "first_archived_date": "2026-07-07",
         "latest_popular_paths": [],
@@ -2160,8 +2160,8 @@
         0,
         0,
         0,
-        20,
-        57,
+        47,
+        30,
         0,
         0,
         0,
@@ -2307,12 +2307,12 @@
           "uniques": 0
         },
         "clones_all_time": {
-          "count": 44,
-          "uniques": 42
+          "count": 45,
+          "uniques": 43
         },
         "clones_14d": {
-          "count": 3,
-          "uniques": 3
+          "count": 4,
+          "uniques": 4
         },
         "first_archived_date": "2026-07-05",
         "latest_popular_paths": [],
@@ -2555,12 +2555,12 @@
           "uniques": 0
         },
         "clones_all_time": {
-          "count": 115,
-          "uniques": 72
+          "count": 116,
+          "uniques": 73
         },
         "clones_14d": {
-          "count": 7,
-          "uniques": 7
+          "count": 8,
+          "uniques": 8
         },
         "first_archived_date": "2026-11-11",
         "latest_popular_paths": [],
@@ -2636,8 +2636,8 @@
         0,
         0,
         0,
-        6,
-        6,
+        11,
+        1,
         0,
         0,
         0,
@@ -2801,8 +2801,8 @@
           "uniques": 51
         },
         "clones_14d": {
-          "count": 4,
-          "uniques": 4
+          "count": 2,
+          "uniques": 2
         },
         "first_archived_date": "2026-07-05",
         "latest_popular_paths": [],
@@ -2919,12 +2919,12 @@
           "uniques": 0
         },
         "clones_all_time": {
-          "count": 77,
-          "uniques": 70
+          "count": 78,
+          "uniques": 71
         },
         "clones_14d": {
-          "count": 3,
-          "uniques": 3
+          "count": 4,
+          "uniques": 4
         },
         "first_archived_date": "2026-07-05",
         "latest_popular_paths": [],
@@ -3039,12 +3039,12 @@
           "uniques": 1
         },
         "clones_all_time": {
-          "count": 237,
-          "uniques": 178
+          "count": 239,
+          "uniques": 180
         },
         "clones_14d": {
-          "count": 7,
-          "uniques": 7
+          "count": 9,
+          "uniques": 9
         },
         "first_archived_date": "2026-07-05",
         "latest_popular_paths": [
@@ -3166,12 +3166,12 @@
           "uniques": 0
         },
         "clones_all_time": {
-          "count": 64,
-          "uniques": 61
+          "count": 65,
+          "uniques": 62
         },
         "clones_14d": {
-          "count": 3,
-          "uniques": 3
+          "count": 4,
+          "uniques": 4
         },
         "first_archived_date": "2026-07-05",
         "latest_popular_paths": [],
@@ -3290,8 +3290,8 @@
           "uniques": 72
         },
         "clones_14d": {
-          "count": 5,
-          "uniques": 5
+          "count": 4,
+          "uniques": 4
         },
         "first_archived_date": "2026-07-05",
         "latest_popular_paths": [],
@@ -3887,12 +3887,12 @@
           "uniques": 0
         },
         "clones_all_time": {
-          "count": 34,
-          "uniques": 34
+          "count": 35,
+          "uniques": 35
         },
         "clones_14d": {
-          "count": 3,
-          "uniques": 3
+          "count": 4,
+          "uniques": 4
         },
         "first_archived_date": "2026-07-05",
         "latest_popular_paths": [],
@@ -3956,8 +3956,8 @@
         0,
         0,
         0,
-        0,
-        6,
+        4,
+        2,
         0,
         0,
         1,
@@ -3999,24 +3999,73 @@
       },
       "traffic": {
         "views_all_time": {
-          "count": 0,
-          "uniques": 0
+          "count": 13,
+          "uniques": 1
         },
         "views_14d": {
-          "count": 0,
-          "uniques": 0
+          "count": 13,
+          "uniques": 1
         },
         "clones_all_time": {
-          "count": 72,
-          "uniques": 62
+          "count": 73,
+          "uniques": 63
         },
         "clones_14d": {
-          "count": 26,
-          "uniques": 17
+          "count": 27,
+          "uniques": 18
         },
         "first_archived_date": "2026-07-05",
-        "latest_popular_paths": [],
-        "latest_popular_referrers": []
+        "latest_popular_paths": [
+          {
+            "path": "/admin05/tianyiyun-signin",
+            "title": "Overview",
+            "count": 3,
+            "uniques": 1
+          },
+          {
+            "path": "/admin05/tianyiyun-signin/pulls",
+            "title": "/pulls",
+            "count": 3,
+            "uniques": 1
+          },
+          {
+            "path": "/admin05/tianyiyun-signin/blob/main/index.js",
+            "title": "/blob/main/index.js",
+            "count": 2,
+            "uniques": 1
+          },
+          {
+            "path": "/admin05/tianyiyun-signin/pulse",
+            "title": "/pulse",
+            "count": 2,
+            "uniques": 1
+          },
+          {
+            "path": "/admin05/tianyiyun-signin/agents",
+            "title": "/agents",
+            "count": 1,
+            "uniques": 1
+          },
+          {
+            "path": "/admin05/tianyiyun-signin/blob/main/package.json",
+            "title": "/blob/main/package.json",
+            "count": 1,
+            "uniques": 1
+          },
+          {
+            "path": "/admin05/tianyiyun-signin/issues",
+            "title": "/issues",
+            "count": 1,
+            "uniques": 1
+          }
+        ],
+        "latest_popular_referrers": [
+          {
+            "referrer": "github.com",
+            "count": 2,
+            "uniques": 1
+          }
+        ]
       },
       "data_file": "data/repositories/tianyiyun-signin.json",
       "collection_errors": []
@@ -4127,8 +4176,8 @@
           "uniques": 0
         },
         "clones_all_time": {
-          "count": 28,
-          "uniques": 28
+          "count": 29,
+          "uniques": 29
         },
         "clones_14d": {
           "count": 2,
@@ -4251,8 +4300,8 @@
           "uniques": 29
         },
         "clones_14d": {
-          "count": 2,
-          "uniques": 2
+          "count": 1,
+          "uniques": 1
         },
         "first_archived_date": "2026-06-30",
         "latest_popular_paths": [],
@@ -4319,8 +4368,8 @@
         0,
         0,
         2,
-        16,
-        18,
+        19,
+        15,
         0,
         0,
         0,
@@ -4367,12 +4416,12 @@
           "uniques": 0
         },
         "clones_all_time": {
-          "count": 54,
-          "uniques": 48
+          "count": 55,
+          "uniques": 49
         },
         "clones_14d": {
-          "count": 3,
-          "uniques": 3
+          "count": 4,
+          "uniques": 4
         },
         "first_archived_date": "2026-07-05",
         "latest_popular_paths": [],
@@ -4483,8 +4532,8 @@
           "uniques": 3
         },
         "views_14d": {
-          "count": 1,
-          "uniques": 1
+          "count": 0,
+          "uniques": 0
         },
         "clones_all_time": {
           "count": 229,
