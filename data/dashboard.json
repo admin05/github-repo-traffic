@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
   "owner": "admin05",
-  "generated_at": "2026-12-28T02:56:04Z",
+  "generated_at": "2026-12-29T04:42:30Z",
   "repository_count": 37,
   "repositories": [
     {
@@ -114,8 +114,8 @@
           "uniques": 43
         },
         "clones_14d": {
-          "count": 4,
-          "uniques": 4
+          "count": 3,
+          "uniques": 3
         },
         "first_archived_date": "2026-10-30",
         "latest_popular_paths": [],
@@ -230,12 +230,12 @@
           "uniques": 0
         },
         "clones_all_time": {
-          "count": 62,
-          "uniques": 58
+          "count": 64,
+          "uniques": 59
         },
         "clones_14d": {
-          "count": 3,
-          "uniques": 3
+          "count": 5,
+          "uniques": 4
         },
         "first_archived_date": "2026-07-05",
         "latest_popular_paths": [],
@@ -303,8 +303,8 @@
         0,
         0,
         0,
-        0,
-        5,
+        4,
+        1,
         0,
         0,
         0,
@@ -350,12 +350,12 @@
           "uniques": 0
         },
         "clones_all_time": {
-          "count": 53,
-          "uniques": 51
+          "count": 55,
+          "uniques": 52
         },
         "clones_14d": {
-          "count": 2,
-          "uniques": 2
+          "count": 4,
+          "uniques": 3
         },
         "first_archived_date": "2026-07-05",
         "latest_popular_paths": [],
@@ -692,9 +692,9 @@
         0,
         0,
         0,
-        43,
-        49,
-        3,
+        59,
+        36,
+        0,
         0,
         0,
         0,
@@ -717,16 +717,16 @@
           "uniques": 3
         },
         "views_14d": {
-          "count": 17,
-          "uniques": 1
+          "count": 0,
+          "uniques": 0
         },
         "clones_all_time": {
           "count": 62,
           "uniques": 41
         },
         "clones_14d": {
-          "count": 23,
-          "uniques": 14
+          "count": 19,
+          "uniques": 11
         },
         "first_archived_date": "2026-11-25",
         "latest_popular_paths": [
@@ -854,8 +854,8 @@
         0,
         0,
         0,
-        0,
-        11,
+        8,
+        3,
         8,
         0,
         0,
@@ -863,9 +863,9 @@
         0,
         0,
         0,
-        0,
-        11,
-        22,
+        2,
+        13,
+        18,
         0,
         0,
         0,
@@ -900,11 +900,11 @@
           "uniques": 0
         },
         "clones_all_time": {
-          "count": 347,
-          "uniques": 249
+          "count": 349,
+          "uniques": 250
         },
         "clones_14d": {
-          "count": 8,
+          "count": 9,
           "uniques": 7
         },
         "first_archived_date": "2026-07-05",
@@ -974,18 +974,18 @@
         0,
         15,
         5,
-        4,
-        3,
+        7,
+        0,
         6,
         1,
         0,
         0,
         0,
         0,
-        5,
-        8,
-        6,
-        15,
+        10,
+        3,
+        9,
+        12,
         2,
         1,
         12,
@@ -1026,8 +1026,8 @@
           "uniques": 181
         },
         "clones_14d": {
-          "count": 8,
-          "uniques": 7
+          "count": 6,
+          "uniques": 5
         },
         "first_archived_date": "2026-07-05",
         "latest_popular_paths": [],
@@ -1120,8 +1120,8 @@
         0,
         0,
         0,
-        0,
-        39,
+        6,
+        33,
         0,
         0,
         0,
@@ -1151,12 +1151,12 @@
           "uniques": 0
         },
         "clones_all_time": {
-          "count": 9,
-          "uniques": 9
+          "count": 10,
+          "uniques": 10
         },
         "clones_14d": {
-          "count": 1,
-          "uniques": 1
+          "count": 2,
+          "uniques": 2
         },
         "first_archived_date": "2026-10-02",
         "latest_popular_paths": [],
@@ -1244,8 +1244,8 @@
         0,
         0,
         0,
-        13,
-        12,
+        25,
+        0,
         4,
         3,
         0,
@@ -1518,8 +1518,8 @@
           "uniques": 51
         },
         "clones_14d": {
-          "count": 5,
-          "uniques": 4
+          "count": 4,
+          "uniques": 3
         },
         "first_archived_date": "2026-07-05",
         "latest_popular_paths": [
@@ -1647,12 +1647,12 @@
           "uniques": 0
         },
         "clones_all_time": {
-          "count": 56,
-          "uniques": 54
+          "count": 58,
+          "uniques": 55
         },
         "clones_14d": {
           "count": 5,
-          "uniques": 5
+          "uniques": 4
         },
         "first_archived_date": "2026-07-05",
         "latest_popular_paths": [],
@@ -1727,10 +1727,10 @@
         3,
         1,
         4,
-        3,
+        4,
         1,
         4,
-        3,
+        2,
         0,
         1,
         0,
@@ -1767,12 +1767,12 @@
           "uniques": 1
         },
         "clones_all_time": {
-          "count": 439,
-          "uniques": 357
+          "count": 440,
+          "uniques": 358
         },
         "clones_14d": {
-          "count": 33,
-          "uniques": 26
+          "count": 26,
+          "uniques": 22
         },
         "first_archived_date": "2026-07-05",
         "latest_popular_paths": [
@@ -1844,8 +1844,8 @@
       "license": "MIT",
       "created_at": "2026-07-20T02:42:54Z",
       "updated_at": "2026-11-12T04:55:49Z",
-      "pushed_at": "2026-12-27T02:41:55Z",
-      "size_kb": 1237,
+      "pushed_at": "2026-12-28T02:57:48Z",
+      "size_kb": 1245,
       "stars": 0,
       "forks": 0,
       "watchers": 0,
@@ -1888,8 +1888,8 @@
         0,
         0,
         0,
-        0,
-        15,
+        9,
+        7,
         7,
         8,
         7,
@@ -1931,12 +1931,12 @@
           "uniques": 0
         },
         "clones_all_time": {
-          "count": 1517,
-          "uniques": 984
+          "count": 1536,
+          "uniques": 995
         },
         "clones_14d": {
-          "count": 108,
-          "uniques": 71
+          "count": 113,
+          "uniques": 73
         },
         "first_archived_date": "2026-07-07",
         "latest_popular_paths": [],
@@ -2002,8 +2002,8 @@
         0,
         0,
         0,
-        0,
-        2,
+        1,
+        1,
         0,
         0,
         0,
@@ -2041,12 +2041,12 @@
       },
       "traffic": {
         "views_all_time": {
-          "count": 56,
-          "uniques": 35
+          "count": 58,
+          "uniques": 37
         },
         "views_14d": {
-          "count": 2,
-          "uniques": 2
+          "count": 4,
+          "uniques": 4
         },
         "clones_all_time": {
           "count": 45,
@@ -2061,8 +2061,8 @@
           {
             "path": "/admin05/Herobrine-Mirror-Monster-Release",
             "title": "Overview",
-            "count": 2,
-            "uniques": 2
+            "count": 4,
+            "uniques": 4
           }
         ],
         "latest_popular_referrers": []
@@ -2154,8 +2154,8 @@
         0,
         0,
         0,
-        66,
-        11,
+        77,
+        0,
         0,
         0,
         0,
@@ -2250,8 +2250,8 @@
         0,
         0,
         0,
-        0,
-        3,
+        1,
+        2,
         1,
         0,
         0,
@@ -2265,8 +2265,8 @@
         0,
         0,
         1,
-        0,
         1,
+        0,
         0,
         0,
         0,
@@ -2305,8 +2305,8 @@
           "uniques": 43
         },
         "clones_14d": {
-          "count": 4,
-          "uniques": 4
+          "count": 3,
+          "uniques": 3
         },
         "first_archived_date": "2026-07-05",
         "latest_popular_paths": [],
@@ -2743,8 +2743,8 @@
         0,
         0,
         0,
-        7,
         8,
+        7,
         0,
         0,
         0,
@@ -2795,8 +2795,8 @@
           "uniques": 51
         },
         "clones_14d": {
-          "count": 2,
-          "uniques": 2
+          "count": 1,
+          "uniques": 1
         },
         "first_archived_date": "2026-07-05",
         "latest_popular_paths": [],
@@ -2875,8 +2875,8 @@
         0,
         0,
         0,
-        0,
-        5,
+        1,
+        4,
         0,
         0,
         0,
@@ -2917,8 +2917,8 @@
           "uniques": 71
         },
         "clones_14d": {
-          "count": 4,
-          "uniques": 4
+          "count": 3,
+          "uniques": 3
         },
         "first_archived_date": "2026-07-05",
         "latest_popular_paths": [],
@@ -2982,10 +2982,10 @@
         0,
         0,
         0,
-        15,
-        5,
+        17,
+        4,
         3,
-        1,
+        0,
         3,
         0,
         2,
@@ -3006,8 +3006,8 @@
         0,
         0,
         0,
-        7,
-        3,
+        9,
+        1,
         0,
         0,
         0,
@@ -3037,8 +3037,8 @@
           "uniques": 181
         },
         "clones_14d": {
-          "count": 10,
-          "uniques": 10
+          "count": 8,
+          "uniques": 8
         },
         "first_archived_date": "2026-07-05",
         "latest_popular_paths": [
@@ -3160,12 +3160,12 @@
           "uniques": 0
         },
         "clones_all_time": {
-          "count": 67,
-          "uniques": 64
+          "count": 69,
+          "uniques": 66
         },
         "clones_14d": {
-          "count": 5,
-          "uniques": 5
+          "count": 7,
+          "uniques": 7
         },
         "first_archived_date": "2026-07-05",
         "latest_popular_paths": [],
@@ -3371,8 +3371,8 @@
         0,
         0,
         0,
-        0,
         8,
+        0,
         0,
         0,
         0,
@@ -3645,8 +3645,8 @@
           "uniques": 29
         },
         "clones_14d": {
-          "count": 4,
-          "uniques": 4
+          "count": 3,
+          "uniques": 3
         },
         "first_archived_date": "2026-07-05",
         "latest_popular_paths": [],
@@ -3715,8 +3715,8 @@
         0,
         0,
         0,
-        0,
         3,
+        0,
         0,
         0,
         0,
@@ -3765,8 +3765,8 @@
           "uniques": 51
         },
         "clones_14d": {
-          "count": 5,
-          "uniques": 5
+          "count": 4,
+          "uniques": 4
         },
         "first_archived_date": "2026-07-05",
         "latest_popular_paths": [],
@@ -3885,8 +3885,8 @@
           "uniques": 35
         },
         "clones_14d": {
-          "count": 4,
-          "uniques": 4
+          "count": 3,
+          "uniques": 3
         },
         "first_archived_date": "2026-07-05",
         "latest_popular_paths": [],
@@ -3980,8 +3980,8 @@
         0,
         0,
         0,
-        0,
-        2
+        2,
+        0
       ],
       "community_health_percentage": 14,
       "counts": {
@@ -4005,8 +4005,8 @@
           "uniques": 64
         },
         "clones_14d": {
-          "count": 28,
-          "uniques": 19
+          "count": 27,
+          "uniques": 18
         },
         "first_archived_date": "2026-07-05",
         "latest_popular_paths": [
@@ -4362,8 +4362,8 @@
         0,
         2,
         0,
-        19,
-        15,
+        26,
+        8,
         0,
         0,
         0,
@@ -4414,8 +4414,8 @@
           "uniques": 51
         },
         "clones_14d": {
-          "count": 6,
-          "uniques": 5
+          "count": 5,
+          "uniques": 4
         },
         "first_archived_date": "2026-07-05",
         "latest_popular_paths": [],
@@ -4505,8 +4505,8 @@
         0,
         0,
         9,
-        3,
-        2,
+        5,
+        0,
         0,
         0,
         0,
@@ -4538,21 +4538,8 @@
           "uniques": 4
         },
         "first_archived_date": "2026-10-29",
-        "latest_popular_paths": [
-          {
-            "path": "/admin05/xiaoheihe",
-            "title": "Overview",
-            "count": 1,
-            "uniques": 1
-          }
-        ],
-        "latest_popular_referrers": [
-          {
-            "referrer": "github.com",
-            "count": 1,
-            "uniques": 1
-          }
-        ]
+        "latest_popular_paths": [],
+        "latest_popular_referrers": []
       },
       "data_file": "data/repositories/xiaoheihe.json",
       "collection_errors": []
@@ -4637,9 +4624,9 @@
         0,
         0,
         0,
-        13,
-        1,
+        14,
         4,
+        0,
         0,
         0,
         0,
