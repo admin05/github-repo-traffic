@@ -33,7 +33,7 @@
     "has_pages": false,
     "has_discussions": false
   },
-  "collected_at": "2026-12-30T03:33:40Z",
+  "collected_at": "2026-12-31T03:44:26Z",
   "metadata_history": [
     {
       "date": "2026-12-08",
@@ -218,6 +218,14 @@
       "watchers": 0,
       "open_issues_and_pulls": 0,
       "size_kb": 264604
+    },
+    {
+      "date": "2026-12-31",
+      "stars": 2,
+      "forks": 0,
+      "watchers": 0,
+      "open_issues_and_pulls": 0,
+      "size_kb": 264604
     }
   ],
   "languages": {
@@ -296,8 +304,8 @@
       0,
       0,
       0,
-      67,
-      28,
+      76,
+      19,
       0,
       0,
       0,
@@ -533,6 +541,11 @@
         "timestamp": "2026-12-28T00:00:00Z",
         "count": 0,
         "uniques": 0
+      },
+      {
+        "timestamp": "2026-12-29T00:00:00Z",
+        "count": 1,
+        "uniques": 1
       }
     ],
     "clones": [
@@ -703,6 +716,11 @@
       },
       {
         "timestamp": "2026-12-28T00:00:00Z",
+        "count": 1,
+        "uniques": 1
+      },
+      {
+        "timestamp": "2026-12-29T00:00:00Z",
         "count": 1,
         "uniques": 1
       }
@@ -1881,6 +1899,18 @@
             "uniques": 1
           }
         ]
+      },
+      {
+        "date": "2026-12-31",
+        "captured_at": "2026-12-31T03:44:26Z",
+        "items": [
+          {
+            "path": "/admin05/ck2-macos-chinese-patch",
+            "title": "Overview",
+            "count": 1,
+            "uniques": 1
+          }
+        ]
       }
     ],
     "popular_referrers": [
@@ -2081,6 +2111,11 @@
       {
         "date": "2026-12-30",
         "captured_at": "2026-12-30T03:33:40Z",
+        "items": []
+      },
+      {
+        "date": "2026-12-31",
+        "captured_at": "2026-12-31T03:44:26Z",
         "items": []
       }
     ]
