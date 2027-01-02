@@ -33,7 +33,7 @@
     "has_pages": false,
     "has_discussions": false
   },
-  "collected_at": "2027-01-01T03:50:57Z",
+  "collected_at": "2027-01-02T03:32:20Z",
   "metadata_history": [
     {
       "date": "2026-07-20",
@@ -1346,6 +1346,14 @@
       "watchers": 0,
       "open_issues_and_pulls": 0,
       "size_kb": 28
+    },
+    {
+      "date": "2027-01-02",
+      "stars": 0,
+      "forks": 0,
+      "watchers": 0,
+      "open_issues_and_pulls": 0,
+      "size_kb": 28
     }
   ],
   "languages": {
@@ -2382,6 +2390,11 @@
         "timestamp": "2026-12-30T00:00:00Z",
         "count": 0,
         "uniques": 0
+      },
+      {
+        "timestamp": "2026-12-31T00:00:00Z",
+        "count": 0,
+        "uniques": 0
       }
     ],
     "clones": [
@@ -3277,6 +3290,11 @@
       },
       {
         "timestamp": "2026-12-30T00:00:00Z",
+        "count": 0,
+        "uniques": 0
+      },
+      {
+        "timestamp": "2026-12-31T00:00:00Z",
         "count": 0,
         "uniques": 0
       }
@@ -4359,6 +4377,54 @@
             "uniques": 1
           }
         ]
+      },
+      {
+        "date": "2027-01-02",
+        "captured_at": "2027-01-02T03:32:20Z",
+        "items": [
+          {
+            "path": "/admin05/tianyiyun-signin",
+            "title": "Overview",
+            "count": 3,
+            "uniques": 1
+          },
+          {
+            "path": "/admin05/tianyiyun-signin/pulls",
+            "title": "/pulls",
+            "count": 3,
+            "uniques": 1
+          },
+          {
+            "path": "/admin05/tianyiyun-signin/blob/main/index.js",
+            "title": "/blob/main/index.js",
+            "count": 2,
+            "uniques": 1
+          },
+          {
+            "path": "/admin05/tianyiyun-signin/pulse",
+            "title": "/pulse",
+            "count": 2,
+            "uniques": 1
+          },
+          {
+            "path": "/admin05/tianyiyun-signin/agents",
+            "title": "/agents",
+            "count": 1,
+            "uniques": 1
+          },
+          {
+            "path": "/admin05/tianyiyun-signin/blob/main/package.json",
+            "title": "/blob/main/package.json",
+            "count": 1,
+            "uniques": 1
+          },
+          {
+            "path": "/admin05/tianyiyun-signin/issues",
+            "title": "/issues",
+            "count": 1,
+            "uniques": 1
+          }
+        ]
       }
     ],
     "popular_referrers": [
@@ -5210,6 +5276,17 @@
       {
         "date": "2027-01-01",
         "captured_at": "2027-01-01T03:50:57Z",
+        "items": [
+          {
+            "referrer": "github.com",
+            "count": 2,
+            "uniques": 1
+          }
+        ]
+      },
+      {
+        "date": "2027-01-02",
+        "captured_at": "2027-01-02T03:32:20Z",
         "items": [
           {
             "referrer": "github.com",
